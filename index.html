@@ -2,7 +2,52 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Debojit Khastagir — Web Developer</title>
+<title>Debojit Khastagir — Laravel &amp; PHP Full Stack Developer</title>
+<meta name="description" content="Debojit Khastagir is a full stack developer who builds business systems, online stores and fast, responsive websites with Laravel, PHP, MySQL and JavaScript. See his work and get in touch.">
+<meta name="theme-color" content="#0f1b3d">
+<!-- BEFORE YOU GO LIVE: replace https://your-domain.com (6 places in this head) with your real domain, e.g. https://debojit.dev -->
+<link rel="canonical" href="https://your-domain.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Debojit Khastagir">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://your-domain.com/">
+<meta property="og:title" content="Debojit Khastagir — Laravel &amp; PHP Full Stack Developer">
+<meta property="og:description" content="Business systems, online stores and fast websites built with Laravel, PHP and JavaScript. See selected work and start a project.">
+<meta property="og:image" content="https://your-domain.com/photos/debojit.jpeg">
+<meta property="og:image:alt" content="Debojit Khastagir, full stack web developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Debojit Khastagir — Laravel &amp; PHP Full Stack Developer">
+<meta name="twitter:description" content="Business systems, online stores and fast websites built with Laravel, PHP and JavaScript. See selected work and start a project.">
+<meta name="twitter:image" content="https://your-domain.com/photos/debojit.jpeg">
+<meta name="twitter:image:alt" content="Debojit Khastagir, full stack web developer">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Debojit Khastagir",
+ "jobTitle": "Full Stack Web Developer",
+ "url": "https://your-domain.com/",
+ "image": "https://your-domain.com/photos/debojit.jpeg",
+ "email": "mailto:debojitkhastagir@gmail.com",
+ "knowsAbout": [
+  "PHP",
+  "Laravel",
+  "MySQL",
+  "JavaScript",
+  "HTML",
+  "CSS",
+  "REST APIs",
+  "Git"
+ ],
+ "knowsLanguage": [
+  "Bengali",
+  "English"
+ ],
+ "sameAs": [
+  "https://github.com/debojit-dev-bd"
+ ]
+}
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <link rel="shortcut icon" href="./photos/favicon.png" type="image/x-icon">
@@ -211,6 +256,9 @@ margin-top:20px;
 
 /* HERO */
 
+h1 .b::selection{background:rgba(255,138,0,.25);-webkit-text-fill-color:#0f1b3d}
+body{-webkit-tap-highlight-color:transparent}
+
 .hero{
 padding:140px 0 60px;
 display:grid;
@@ -264,6 +312,8 @@ color:#0f1b3d;
 
 h1 .b{
 display:block;
+padding-bottom:.16em;
+margin-bottom:-.16em;
 background:linear-gradient(90deg,#0f1b3d 0%,#34457a 45%,#ff8a00 100%);
 -webkit-background-clip:text;
 background-clip:text;
@@ -1853,646 +1903,81 @@ to{transform:none;opacity:1}
 .wk-seg.on i{animation:none;transform:scaleX(1)}
 }
 
-/* PRACTICE ARENA */
-
-#arena{padding-top:40px}
-
-.ar-head{text-align:center;max-width:760px;margin:0 auto 46px}
-.ar-head h2{margin:14px 0 16px}
-.ar-head p{margin:0;color:var(--mut);font-size:18px}
-
-.ar{
-background:#e9ecf3;
-border:1px solid var(--line);
-border-radius:30px;
-padding:20px;
-box-shadow:0 40px 80px -30px rgba(15,27,61,.22);
-}
-
-.ar.fs{
-position:fixed;
-inset:0;
-z-index:400;
-border-radius:0;
-overflow:auto;
-padding:18px;
-}
-
-.ar-top{
-display:flex;
-align-items:center;
-gap:14px;
-margin-bottom:14px;
-flex-wrap:wrap;
-}
-
-.ar-back{
-width:42px;
-height:42px;
-border-radius:50%;
-background:#fff;
-display:grid;
-place-items:center;
-color:var(--tx);
-text-decoration:none;
-box-shadow:0 2px 8px rgba(15,27,61,.08);
-transition:.25s;
-}
-
-.ar-back:hover{transform:translateX(-3px);color:var(--g)}
-
-.ar-title{font-size:21px;font-weight:600;letter-spacing:-.02em}
-
-.ar-badge{
-font:600 12px 'Space Grotesk',sans-serif;
-letter-spacing:.04em;
-padding:5px 12px;
-border-radius:999px;
-background:#d9f5e5;
-color:#1c9a58;
-}
-
-.ar-nav{margin-left:auto;display:flex;gap:10px}
-
-.ar-nb{
-border:0;
-background:#fff;
-color:var(--tx);
-font:500 16px 'Space Grotesk',sans-serif;
-padding:10px 18px;
-border-radius:999px;
-cursor:pointer;
-display:inline-flex;
-align-items:center;
-gap:7px;
-box-shadow:0 2px 8px rgba(15,27,61,.07);
-transition:.2s;
-}
-
-.ar-nb:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 8px 18px rgba(15,27,61,.12)}
-.ar-nb:disabled{color:#9aa2b6;cursor:default;box-shadow:none}
-.ar-nb svg{width:12px;height:12px;fill:currentColor}
-
-.ar-grid{
-display:grid;
-grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
-gap:14px;
-height:660px;
-}
-
-.ar.fs .ar-grid{height:calc(100vh - 110px);min-height:560px}
-
-.ar-card{
-background:#fff;
-border-radius:20px;
-overflow:hidden;
-display:flex;
-flex-direction:column;
-min-height:0;
-min-width:0;
-}
-
-.ar-right{
-display:grid;
-grid-template-rows:minmax(0,1.3fr) minmax(0,1fr);
-gap:14px;
-min-height:0;
-min-width:0;
-}
-
-.ar-i{
-width:16px;
-height:16px;
-flex:none;
-fill:none;
-stroke:currentColor;
-stroke-width:1.9;
-stroke-linecap:round;
-stroke-linejoin:round;
-}
-
-.ar-tabs{
-display:flex;
-align-items:center;
-gap:24px;
-padding:0 24px;
-height:56px;
-flex:none;
-border-bottom:1px solid #eceff5;
-}
-
-.ar-tab{
-border:0;
-background:none;
-font:500 16px 'Space Grotesk',sans-serif;
-color:#6b7590;
-display:inline-flex;
-align-items:center;
-gap:8px;
-cursor:pointer;
-padding:0;
-height:100%;
-position:relative;
-transition:color .2s;
-}
-
-.ar-tab:hover{color:var(--tx)}
-.ar-tab.on{color:#f26b00}
-
-.ar-tab.on::after{
-content:"";
-position:absolute;
-left:0;
-right:0;
-bottom:-1px;
-height:2px;
-border-radius:2px;
-background:#f26b00;
-}
-
-.ar-tab:focus-visible{outline:2px solid var(--g);outline-offset:-2px;border-radius:6px}
-
-.ar-botw{display:flex;align-items:center;margin-left:-6px}
-
-.ar-bot{display:block;overflow:visible;animation:arFloat 3.4s ease-in-out infinite}
-.ar-bot .e-happy,.ar-bot .m-sad{display:none}
-.ar-bot.happy .e-idle{display:none}
-.ar-bot.happy .e-happy{display:block}
-.ar-bot.sad .m-smile{display:none}
-.ar-bot.sad .m-sad{display:block}
-.ar-bot.think #arEyes{animation:arScan 1s ease-in-out infinite alternate}
-
-.ar-bot .eye{
-transform-box:fill-box;
-transform-origin:center;
-animation:arBlink 4.6s infinite;
-}
-
-.ar-bot #arEyes{transition:transform .12s ease-out}
-
-@keyframes arFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
-@keyframes arBlink{0%,91%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
-@keyframes arScan{from{transform:translateX(-2.4px)}to{transform:translateX(2.4px)}}
-
-.ar-say{
-margin-left:10px;
-position:relative;
-font:500 12.5px 'Space Grotesk',sans-serif;
-color:#5b647d;
-background:#f3f5fa;
-border:1px solid #e3e7f0;
-padding:5px 12px;
-border-radius:12px;
-white-space:nowrap;
-}
-
-.ar-say::before{
-content:"";
-position:absolute;
-left:-5px;
-top:50%;
-width:8px;
-height:8px;
-margin-top:-4px;
-background:#f3f5fa;
-border-left:1px solid #e3e7f0;
-border-bottom:1px solid #e3e7f0;
-transform:rotate(45deg);
-}
-
-.ar-say.pop{animation:arPop .4s cubic-bezier(.2,.9,.3,1.3)}
-@keyframes arPop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
-
-.ar-pane{
-flex:1;
-min-height:0;
-overflow:auto;
-padding:24px 26px 28px;
-scrollbar-width:thin;
-scrollbar-color:#aeb4c4 transparent;
-}
-
-.ar-pane[hidden]{display:none}
-
-.ar-ptitle{font-size:31px;font-weight:600;letter-spacing:-.03em;line-height:1.15;margin:0 0 22px}
-.ar-sh{font-size:19px;font-weight:600;letter-spacing:-.015em;margin:22px 0 8px}
-.ar-pp{margin:0;color:#5b647d;font-size:16px}
-
-.ar-box{
-background:#f7f8fb;
-border:1px solid #e3e7f0;
-border-radius:12px;
-padding:16px 18px;
-color:#5b647d;
-font-size:15.5px;
-}
-
-.ar-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.ar-box small{display:block;font-size:13px;color:#8a93a6;margin-bottom:6px}
-.ar-box pre{margin:0;font:13.5px/1.7 'JetBrains Mono',monospace;color:var(--tx)}
-
-.ar-empty{
-color:#8a93a6;
-text-align:center;
-padding:46px 18px;
-font-size:15px;
-}
-
-.ar-empty .ar-i{width:30px;height:30px;margin-bottom:10px;display:block;margin-inline:auto;color:#c3c9d8}
-
-.ar-sub{
-display:grid;
-grid-template-columns:auto 1fr auto;
-gap:14px;
-align-items:center;
-padding:13px 0;
-border-bottom:1px solid #eceff5;
-font-size:15px;
-}
-
-.ar-sub b{font-weight:600}
-.ar-sub.ok b{color:#1c9a58}
-.ar-sub.bad b{color:#d6453a}
-.ar-sub small{color:#8a93a6;font:12.5px 'JetBrains Mono',monospace}
-
-/* code card */
-
-.ar-code{
---c-bg:#fff;
---c-bar:#f4f6fa;
---c-line:#eceff5;
---c-tx:#0f1b3d;
---c-gut:#9aa2b6;
---c-bi:#1f5ae0;
---c-nu:#12a05c;
---c-st:#d9731a;
---c-cm:#98a1b5;
---c-kw:#a23fd1;
---c-mut:#5b647d;
-background:var(--c-bg);
-color:var(--c-tx);
-transition:background .3s,color .3s;
-}
-
-.ar-code.dk{
---c-bg:#0f1424;
---c-bar:#161c31;
---c-line:#232b45;
---c-tx:#e8ebf6;
---c-gut:#5f6989;
---c-bi:#7fb2ff;
---c-nu:#5fe0a1;
---c-st:#ffb468;
---c-cm:#6d7694;
---c-kw:#d79bff;
---c-mut:#9aa4c4;
-}
-
-.ar-code .ar-tabs{border-color:var(--c-line)}
-.ar-code .ar-tab{color:var(--c-tx);cursor:default}
-.ar-code .ar-tab .ar-i{color:#f26b00}
-
-.ar-tool{
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:0 18px 0 24px;
-height:46px;
-flex:none;
-background:var(--c-bar);
-border-bottom:1px solid var(--c-line);
-font-weight:500;
-transition:background .3s;
-}
-
-.ar-lang{display:flex;align-items:center;gap:6px}
-.ar-ic{display:flex;gap:6px}
-
-.ar-ib{
-width:34px;
-height:34px;
-border:0;
-border-radius:9px;
-background:none;
-color:var(--c-mut);
-display:grid;
-place-items:center;
-cursor:pointer;
-transition:.2s;
-}
-
-.ar-ib:hover{background:rgba(255,138,0,.14);color:#f26b00}
-.ar-ib:focus-visible{outline:2px solid var(--g)}
-.ar-ib .ar-i{width:18px;height:18px}
-
-.ar-ed{flex:1;min-height:0;overflow:auto;scrollbar-width:thin}
-
-.ar-edin{display:flex;min-height:100%}
-
-.ar-gut{
-position:sticky;
-left:0;
-z-index:2;
-flex:none;
-min-width:52px;
-padding:12px 12px 12px 18px;
-background:var(--c-bg);
-border-right:1px solid var(--c-line);
-color:var(--c-gut);
-font:13px/30px 'JetBrains Mono',monospace;
-text-align:right;
--webkit-user-select:none;
-user-select:none;
-transition:background .3s;
-}
-
-.ar-cw{position:relative;flex:1 0 auto;min-width:calc(100% - 52px)}
-
-.ar-hl,.ar-ta{
-margin:0;
-padding:12px 22px 12px 18px;
-font:14px/30px 'JetBrains Mono',monospace;
-letter-spacing:0;
-tab-size:4;
-white-space:pre;
-}
-
-.ar-hl{color:var(--c-tx);pointer-events:none}
-
-.ar-ta{
-position:absolute;
-inset:0;
-width:100%;
-height:100%;
-border:0;
-outline:0;
-background:transparent;
-color:transparent;
-caret-color:var(--c-tx);
-resize:none;
-overflow:hidden;
-}
-
-.ar-ta::selection{background:rgba(255,138,0,.3);color:transparent}
-
-.t-bi{color:var(--c-bi)}
-.t-nu{color:var(--c-nu)}
-.t-st{color:var(--c-st)}
-.t-cm{color:var(--c-cm);font-style:italic}
-.t-kw{color:var(--c-kw)}
-
-.ar-foot{
-flex:none;
-display:flex;
-align-items:center;
-justify-content:flex-end;
-gap:14px;
-padding:12px 22px;
-border-top:1px solid var(--c-line);
-background:var(--c-bg);
-transition:background .3s;
-}
-
-.ar-hint{margin-right:auto;font:12px 'JetBrains Mono',monospace;color:var(--c-gut)}
-
-.ar-b{
-border:0;
-min-width:106px;
-height:46px;
-padding:0 22px;
-border-radius:12px;
-font:700 16px 'Space Grotesk',sans-serif;
-color:#fff;
-cursor:pointer;
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:8px;
-transition:transform .2s,box-shadow .2s,filter .2s;
-}
-
-.ar-b:hover:not(:disabled){transform:translateY(-2px)}
-.ar-b:active:not(:disabled){transform:scale(.96)}
-.ar-b:disabled{filter:grayscale(.5) opacity(.6);cursor:wait}
-.ar-b:focus-visible{outline:2px solid var(--tx);outline-offset:2px}
-
-.ar-run{background:linear-gradient(180deg,#27c27d,#0f9f5a);box-shadow:0 8px 18px rgba(18,160,92,.3)}
-.ar-sbm{background:linear-gradient(180deg,#ff8f2e,#ff6a00);box-shadow:0 8px 18px rgba(255,106,0,.32)}
-
-/* cases card */
-
-.ar-btabs{
-display:flex;
-align-items:center;
-gap:6px;
-padding:0 16px;
-height:56px;
-flex:none;
-border-bottom:1px solid #eceff5;
-overflow-x:auto;
-scrollbar-width:none;
-}
-
-.ar-btabs .ar-tab{padding:0 10px;font-size:15px;white-space:nowrap;color:#6b7590}
-.ar-btabs .ar-tab.on{color:#f26b00}
-.ar-btabs .ar-tab.on::after{left:10px;right:10px}
-.ar-btabs .ar-tab[data-bt="sample"] .ar-i{color:#12a05c}
-.ar-btabs .ar-tab[data-bt="tests"] .ar-i{color:#2f6df0}
-.ar-btabs .ar-tab[data-bt="custom"] .ar-i{color:#2f6df0}
-.ar-btabs .ar-tab[data-bt="results"] .ar-i{color:#6a4de8}
-
-.ar-pills{display:flex;gap:10px;margin-bottom:18px;flex-wrap:wrap}
-
-.ar-pill{
-border:1px solid #e3e7f0;
-background:#f7f8fb;
-color:var(--tx);
-font:500 15px 'Space Grotesk',sans-serif;
-padding:10px 20px;
-border-radius:12px;
-cursor:pointer;
-transition:.2s;
-}
-
-.ar-pill:hover{border-color:#2f5de8}
-.ar-pill.on{background:#2f5de8;border-color:#2f5de8;color:#fff;box-shadow:0 6px 14px rgba(47,93,232,.3)}
-
-.ar-lbl{
-display:flex;
-align-items:center;
-gap:10px;
-font-weight:600;
-font-size:16px;
-margin:2px 0 10px;
-}
-
-.ar-lbl::before{content:"";width:4px;height:18px;border-radius:2px;background:#12a05c}
-.ar-lbl.o::before{background:#f26b00}
-
-.ar-io{
-margin:0 0 16px;
-background:#f7f8fb;
-border:1px solid #e3e7f0;
-border-radius:12px;
-padding:14px 18px;
-font:14px/1.9 'JetBrains Mono',monospace;
-color:#12a05c;
-white-space:pre-wrap;
-min-height:48px;
-}
-
-.ar-io.o{color:var(--tx)}
-.ar-io.err{color:#d6453a}
-
-.ar-tr{
-display:grid;
-grid-template-columns:auto minmax(0,1fr) auto;
-gap:12px;
-align-items:center;
-padding:11px 0;
-border-bottom:1px solid #eceff5;
-font-size:15px;
-}
-
-.ar-tr small,.ar-rb small{display:block;color:#8a93a6;font:12.5px 'JetBrains Mono',monospace;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-
-.ar-chip{
-font:600 11.5px 'Space Grotesk',sans-serif;
-letter-spacing:.03em;
-padding:3px 10px;
-border-radius:999px;
-background:#eef1f8;
-color:#6b7590;
-}
-
-.ar-chip.ok{background:#d9f5e5;color:#1c9a58}
-.ar-chip.bad{background:#fde3e0;color:#d6453a}
-
-.ar-ta2{
-width:100%;
-min-height:84px;
-border:1px solid #e3e7f0;
-border-radius:12px;
-background:#f7f8fb;
-padding:12px 16px;
-font:14px/1.8 'JetBrains Mono',monospace;
-color:var(--tx);
-resize:vertical;
-outline:none;
-margin-bottom:12px;
-}
-
-.ar-ta2:focus{border-color:#2f5de8;box-shadow:0 0 0 3px rgba(47,93,232,.12)}
-
-.ar-sm{
-border:0;
-border-radius:10px;
-background:#0f1b3d;
-color:#fff;
-font:600 14px 'Space Grotesk',sans-serif;
-padding:10px 18px;
-cursor:pointer;
-margin-bottom:16px;
-transition:.2s;
-}
-
-.ar-sm:hover{background:#f26b00}
-
-.ar-verdict{
-display:flex;
-align-items:center;
-gap:12px;
-padding:14px 18px;
-border-radius:14px;
-margin-bottom:14px;
-font-weight:600;
-background:#eef1f8;
-color:#5b647d;
-transition:background .35s,color .35s;
-}
-
-.ar-verdict small{display:block;font-weight:400;font-size:13.5px;opacity:.85}
-.ar-verdict.ok{background:#d9f5e5;color:#157a45}
-.ar-verdict.bad{background:#fde3e0;color:#b5352b}
-
-.ar-rw{border-bottom:1px solid #eceff5;padding:11px 0;animation:arIn .35s ease both}
-
-@keyframes arIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-
-.ar-rh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
-.ar-rb b{font-weight:600;font-size:15px}
-
-.ar-st{
-width:26px;
-height:26px;
-border-radius:50%;
-display:grid;
-place-items:center;
-font-size:14px;
-font-weight:700;
-background:#eef1f8;
-color:#6b7590;
-}
-
-.ar-st.ok{background:#d9f5e5;color:#1c9a58;animation:arPop .4s cubic-bezier(.2,.9,.3,1.5)}
-.ar-st.bad{background:#fde3e0;color:#d6453a;animation:arPop .4s cubic-bezier(.2,.9,.3,1.5)}
-
-.ar-spin{
-width:13px;
-height:13px;
-border-radius:50%;
-border:2px solid #c9cfdf;
-border-top-color:#f26b00;
-animation:arSpin .7s linear infinite;
-}
-
-@keyframes arSpin{to{transform:rotate(360deg)}}
-
-.ar-ms{font:12.5px 'JetBrains Mono',monospace;color:#8a93a6}
-
-.ar-diff{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:10px;
-margin:10px 0 2px 38px;
-}
-
-.ar-diff div{
-background:#f7f8fb;
-border:1px solid #e3e7f0;
-border-radius:10px;
-padding:8px 12px;
-font:13px/1.6 'JetBrains Mono',monospace;
-white-space:pre-wrap;
-word-break:break-word;
-}
-
-.ar-diff small{display:block;font:11.5px 'Space Grotesk',sans-serif;color:#8a93a6;margin-bottom:2px}
-.ar-diff .g{border-color:#bfe9d2}
-.ar-diff .r{border-color:#f6c7c2;color:#b5352b}
-
-@media(max-width:960px){
-.ar-grid{grid-template-columns:1fr;height:auto}
-.ar-card.ar-left{height:520px}
-.ar-right{grid-template-rows:auto;}
-.ar-code{height:430px}
-.ar-cases{height:430px}
-.ar-say{display:none}
-}
-
-@media(max-width:600px){
-.ar{padding:12px;border-radius:22px}
-.ar-nav{width:100%;margin-left:0}
-.ar-nb{flex:1;justify-content:center}
-.ar-two{grid-template-columns:1fr}
-.ar-ptitle{font-size:26px}
-.ar-hint{display:none}
-.ar-diff{margin-left:0;grid-template-columns:1fr}
-}
-
-@media(prefers-reduced-motion:reduce){
-.ar-bot,.ar-bot .eye,.ar-bot.think #arEyes,.ar-spin{animation:none}
-}
+/* PROJECT LINK ON CARDS */
+.pj-more{display:inline-flex;align-items:center;gap:8px;margin:6px 10px 10px;padding:9px 18px;border-radius:999px;background:var(--tx);color:#fff;font-weight:600;font-size:14px;text-decoration:none;transition:.2s;-webkit-user-drag:none}
+.pj-more:hover{background:var(--g);color:#1a1000}
+.wk .pj{cursor:pointer}
+
+/* AI ASSISTANT */
+#assistant{padding-top:40px}
+.ai-head{text-align:center;max-width:720px;margin:0 auto 42px}
+.ai-head h2{margin:14px 0 16px}
+.ai-head p{margin:0;color:var(--mut);font-size:18px}
+.ai{display:grid;grid-template-columns:300px minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:34px;box-shadow:0 40px 90px rgba(15,27,61,.14);overflow:hidden;max-width:1040px;margin:0 auto}
+.ai-side{background:radial-gradient(320px 260px at 0 0,rgba(255,138,0,.32),transparent 70%),linear-gradient(160deg,#0f1b3d,#17296a);color:#fff;padding:34px 28px;display:flex;flex-direction:column;gap:12px}
+.ai-orb{position:relative;width:74px;height:74px;flex:none;border-radius:50%;background:linear-gradient(135deg,#ffc23d,#ff8a00);display:grid;place-items:center;font:700 30px 'Space Grotesk',sans-serif;color:#0f1b3d}
+.ai-orb::before,.ai-orb::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,138,0,.6);animation:aiPulse 2.8s ease-out infinite}
+.ai-orb::after{animation-delay:1.4s}
+@keyframes aiPulse{to{transform:scale(1.9);opacity:0}}
+.ai-id h3{margin:8px 0 4px;font-size:22px;letter-spacing:-.02em;color:#fff}
+.ai-on{font:12px 'JetBrains Mono',monospace;color:#9fe8b6;display:flex;gap:8px;align-items:center}
+.ai-on::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
+.ai-topics{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:9px;font-size:15px;color:#d3dbf5}
+.ai-topics li::before{content:"✓";color:#ffb400;margin-right:10px;font-weight:700}
+.ai-note{margin:auto 0 0;font-size:13px;color:#93a0cc;line-height:1.5}
+.ai-chat{display:flex;flex-direction:column;min-width:0;height:600px}
+.ai-top{display:flex;justify-content:space-between;align-items:center;padding:15px 22px;border-bottom:1px solid var(--line);font-weight:600}
+.ai-top button{background:transparent;border:1px solid var(--line);color:var(--mut);font:500 13px 'Space Grotesk',sans-serif;padding:7px 14px;border-radius:999px;cursor:pointer;transition:.2s}
+.ai-top button:hover{border-color:var(--g);color:var(--ac)}
+.ai-log{flex:1;overflow-y:auto;padding:22px;display:flex;flex-direction:column;gap:14px;background:#fafbfe;overscroll-behavior:contain}
+.ai-m{display:flex;gap:10px;max-width:90%;animation:aiIn .35s ease both}
+.ai-m.u{align-self:flex-end;flex-direction:row-reverse}
+@keyframes aiIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ai-av{width:34px;height:34px;flex:none;border-radius:50%;background:linear-gradient(135deg,#ffc23d,#ff8a00);display:grid;place-items:center;font-weight:700;font-size:14px;color:#0f1b3d}
+.ai-b{padding:13px 17px;border-radius:20px;font-size:15.5px;line-height:1.55;overflow-wrap:anywhere;min-width:0}
+.ai-m.b .ai-b{background:#eef1f8;color:var(--tx);border-top-left-radius:6px}
+.ai-m.u .ai-b{background:#0f1b3d;color:#fff;border-bottom-right-radius:6px}
+.ai-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.ai-a{display:inline-flex;align-items:center;gap:6px;background:var(--g);color:#1a1000;font-weight:700;font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;transition:.2s}
+.ai-a:hover{transform:translateY(-2px)}
+.ai-a.o{background:#fff;border:1px solid rgba(15,27,61,.15);color:var(--tx)}
+.ai-ph{background:#fff;border:1px solid rgba(255,138,0,.4);border-radius:18px;padding:16px 18px;margin-top:2px}
+.ai-ph small{display:block;font:11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--ac)}
+.ai-ph b{display:block;font-size:26px;letter-spacing:-.02em;margin:4px 0 2px}
+.ai-ty{display:flex;gap:5px;padding:16px 18px!important}
+.ai-ty i{width:8px;height:8px;border-radius:50%;background:#9aa3b9;animation:aiDot 1.1s infinite}
+.ai-ty i:nth-child(2){animation-delay:.18s}.ai-ty i:nth-child(3){animation-delay:.36s}
+@keyframes aiDot{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-5px);opacity:1}}
+.ai-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 22px 2px;scrollbar-width:none;min-height:50px}
+.ai-chips::-webkit-scrollbar{display:none}
+.ai-chip{flex:none;border:1px solid var(--line);background:#fff;color:var(--tx);font:500 14px 'Space Grotesk',sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer;transition:.2s;white-space:nowrap}
+.ai-chip:hover{border-color:var(--g);color:var(--ac);background:#fff8ec}
+.ai-form{display:flex;gap:10px;padding:12px 18px 18px}
+.ai-form input{flex:1;min-width:0;background:#f1f3f9;border:1px solid transparent;border-radius:999px;padding:14px 20px;font:inherit;outline:0;color:var(--tx)}
+.ai-form input:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(255,138,0,.2)}
+.ai-form button{width:52px;height:52px;flex:none;border-radius:50%;border:0;background:var(--g);color:#1a1000;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.ai-form button:hover{transform:scale(1.06)}
+@media(max-width:860px){.ai{grid-template-columns:1fr;border-radius:26px}.ai-side{flex-direction:row;align-items:center;padding:18px 22px;gap:14px}.ai-topics,.ai-note{display:none}.ai-orb{width:52px;height:52px;font-size:22px}.ai-id h3{margin:0 0 2px;font-size:19px}.ai-chat{height:min(640px,80vh)}.ai-m{max-width:96%}}
+@media(prefers-reduced-motion:reduce){.ai-orb::before,.ai-orb::after,.ai-ty i,.ai-m{animation:none}}
+
+/* AI FLOATING BUTTON */
+.ai-fab{position:fixed;right:16px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:10px;text-decoration:none;color:#0f1b3d;transition:opacity .35s,transform .35s}
+.ai-fab.hide{opacity:0;transform:scale(.6) translateY(20px);pointer-events:none}
+.ai-fab-btn{position:relative;width:64px;height:64px;flex:none;border-radius:50%;background:linear-gradient(135deg,#ffc23d,#ff8a00);display:grid;place-items:center;box-shadow:0 14px 34px rgba(255,138,0,.5),0 0 0 4px rgba(255,255,255,.75);transition:transform .25s}
+.ai-fab:hover .ai-fab-btn{transform:scale(1.08) rotate(-6deg)}
+.ai-fab-btn::before,.ai-fab-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,138,0,.55);animation:aiPulse 2.8s ease-out infinite;pointer-events:none}
+.ai-fab-btn::after{animation-delay:1.4s}
+.ai-fab-btn svg{width:30px;height:30px;fill:#0f1b3d;animation:aiTwinkle 3.2s ease-in-out infinite}
+@keyframes aiTwinkle{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.14) rotate(12deg)}}
+.ai-fab-dot{position:absolute;top:2px;right:2px;width:15px;height:15px;border-radius:50%;background:#22c55e;border:3px solid #fff;z-index:1}
+.ai-fab-lb{display:none;background:#0f1b3d;color:#fff;font-weight:600;font-size:14px;padding:11px 18px;border-radius:999px;box-shadow:0 12px 30px rgba(15,27,61,.3);white-space:nowrap;max-width:0;overflow:hidden;padding-inline:0;opacity:0;transition:.3s}
+@media(hover:hover){.ai-fab-lb{display:block}.ai-fab:hover .ai-fab-lb{max-width:160px;padding-inline:18px;opacity:1}.ai-fab{flex-direction:row}.ai-fab-lb{order:-1}}
+.ai-tip{position:fixed;right:16px;bottom:calc(98px + env(safe-area-inset-bottom,0px));z-index:45;max-width:230px;background:#fff;color:#0f1b3d;border:1px solid rgba(15,27,61,.1);border-radius:18px 18px 4px 18px;padding:14px 38px 14px 16px;font-size:14.5px;line-height:1.4;box-shadow:0 18px 44px rgba(15,27,61,.2);opacity:0;transform:translateY(12px) scale(.96);pointer-events:none;transition:.4s}
+.ai-tip.on{opacity:1;transform:none;pointer-events:auto}
+.ai-tip b{display:block;font-size:15px}
+.ai-tip button{position:absolute;top:6px;right:8px;width:26px;height:26px;border:0;background:transparent;color:#8a93a6;font-size:20px;line-height:1;cursor:pointer;border-radius:50%}
+.ai-tip button:hover{background:#eef1f8;color:#0f1b3d}
+@media(prefers-reduced-motion:reduce){.ai-fab-btn::before,.ai-fab-btn::after,.ai-fab-btn svg{animation:none}}
 
 /* NUMBERS · SCROLL STORY */
 
@@ -2969,6 +2454,241 @@ nav{padding-left:12px}
 @media(max-width:860px){.hero{padding-top:140px!important}}
 @media(max-width:600px){.hero{padding:140px 22px 48px!important}}
 </style>
+<style>
+/* FIX: stop any sideways page movement (keeps the fixed nav steady) */
+html{overflow-x:clip;overscroll-behavior-x:none;-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+main>section,main>.hero,footer,.wk{overflow-x:clip}
+nav{left:0;right:0;margin:0 auto;transform:none}
+nav .btn,nav .logo{flex:none;white-space:nowrap}
+/* FIX: the typing line keeps its height so nothing below jumps */
+.role{min-height:1.6em;line-height:1.6}
+.role span{white-space:nowrap}
+@media(max-width:600px){.role{flex-wrap:nowrap}}
+/* smoother works slider: fade the edges with overlays instead of a heavy mask */
+.wk-stage{-webkit-mask-image:none;mask-image:none;-webkit-tap-highlight-color:transparent}
+.wk-stage::before,.wk-stage::after{content:"";position:absolute;top:0;bottom:0;width:9%;z-index:200;pointer-events:none}
+.wk-stage::before{left:0;background:linear-gradient(90deg,#f6f7fb,rgba(246,247,251,0))}
+.wk-stage::after{right:0;background:linear-gradient(270deg,#f6f7fb,rgba(246,247,251,0))}
+.wk .pj{backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-style:flat}
+</style>
+
+<style>
+/* ===== additions ===== */
+.marq.rev{padding:0!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+.marq.rev::before{content:none!important}
+[hidden]{display:none!important}
+button.pj-more{border:0;font-family:inherit;cursor:pointer}
+.skg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.sk{background:var(--pan);border:1px solid var(--line);border-radius:22px;padding:26px;transition:.3s}
+.sk:hover{border-color:rgba(255,138,0,.5);transform:translateY(-3px)}
+.sk h3{margin:0 0 6px;font-size:21px;letter-spacing:-.02em}
+.sk p{margin:0 0 14px;color:var(--mut);font-size:15px}
+.sk .chips{margin:0}
+.vid.vp{display:block;aspect-ratio:auto;padding:30px 32px;color:#fff}
+.vp-h{font-size:12px;color:#ffb400;letter-spacing:.12em;margin-bottom:14px}
+.vp ul{list-style:none;margin:0;padding:0}
+.vp li{padding:14px 0;border-top:1px solid rgba(255,255,255,.14);font-size:17px;color:rgba(255,255,255,.88)}
+.vp li:first-child{border-top:0}
+.vp li b{color:#ffb400;margin-right:6px}
+#pjd{max-width:min(720px,calc(100% - 24px))}
+#pjd .pd{background:#fff;color:#0f1b3d;border-radius:26px;overflow:auto;max-height:calc(100vh - 32px);box-shadow:0 40px 100px rgba(0,0,0,.6);position:relative}
+#pjd .pd-img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+#pjd .pd-x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(15,27,61,.75);color:#fff;font-size:22px;line-height:1;cursor:pointer;z-index:2}
+#pjd .pd-b{padding:26px 28px 28px}
+#pjd h3{margin:4px 0 8px;font-size:28px;letter-spacing:-.03em}
+#pjd .pd-b p{color:#5b647d;margin:0 0 14px}
+#pjd ul{margin:0 0 16px;padding-left:20px;color:#2a3558}
+#pjd li{margin:6px 0}
+#pjd .chips{margin:0 0 20px}
+#pjd .pd-act{display:flex;gap:10px;flex-wrap:wrap}
+#cfst.ok{color:#1c8a3d}#cfst.er{color:#c0392b}
+@media(max-width:760px){.skg{grid-template-columns:1fr}#pjd .pd-b{padding:20px}#pjd h3{font-size:23px}}
+
+/* project role line + case-study blocks */
+.wk .pj p.pjm{font-size:12.5px;line-height:1.5;color:var(--mut);margin-top:-2px}
+.wk .pj p.pjm b{color:var(--tx);font-weight:600}
+#pjd .cs{display:grid;gap:10px;margin:0 0 18px}
+#pjd .cs div{background:#f3f5fb;border-radius:14px;padding:12px 14px}
+#pjd .cs small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a85a00;font-weight:700;margin-bottom:3px}
+#pjd .cs p{margin:0;color:#2a3558;font-size:15px}
+</style>
+<style>
+/* ===== Footer redesign ===== */
+footer{
+background:
+radial-gradient(700px 360px at 12% -10%,rgba(255,138,0,.20),transparent 70%),
+radial-gradient(640px 340px at 100% 110%,rgba(80,110,255,.18),transparent 70%),
+linear-gradient(180deg,#0b1438 0%,#070d26 100%);
+position:relative;
+padding-top:80px;
+}
+footer::before{
+content:"";position:absolute;top:0;left:0;right:0;height:3px;
+background:linear-gradient(90deg,transparent,var(--g),var(--g2),var(--g),transparent);
+box-shadow:0 0 24px rgba(255,138,0,.55);
+}
+footer::after{
+content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);
+background-size:26px 26px;
+-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%);
+mask-image:linear-gradient(180deg,#000,transparent 70%);
+}
+footer .wrap{position:relative;z-index:1}
+
+/* CTA band */
+.f-cta{
+display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+padding:34px 38px;margin-bottom:60px;border-radius:26px;
+background:linear-gradient(135deg,rgba(255,138,0,.20),rgba(255,180,0,.06) 55%,rgba(255,255,255,.04));
+border:1px solid rgba(255,180,0,.30);
+box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);
+backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+}
+.f-kick{display:block;font-size:11px;letter-spacing:.22em;color:var(--g2);margin-bottom:10px}
+.f-cta h3{margin:0;font-size:clamp(24px,3.2vw,36px);line-height:1.18;letter-spacing:-.03em;color:#fff}
+.f-cta-a{display:flex;gap:12px;flex-wrap:wrap}
+footer .f-btn{
+display:inline-flex;align-items:center;gap:10px;margin:0;
+padding:14px 26px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;
+background:linear-gradient(135deg,var(--g),var(--g2));color:#1a1000;
+box-shadow:0 10px 28px rgba(255,138,0,.38);transition:.28s;
+}
+footer .f-btn span{transition:transform .28s}
+footer .f-btn:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(255,138,0,.5);color:#1a1000}
+footer .f-btn:hover span{transform:translateX(4px)}
+footer .f-btn.ghost{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.22);box-shadow:none}
+footer .f-btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff;box-shadow:none}
+
+/* columns */
+.fg{gap:44px}
+footer h4{
+position:relative;display:inline-block;padding-bottom:10px;margin-bottom:20px;color:#fff;
+}
+footer h4::after{
+content:"";position:absolute;left:0;bottom:0;width:26px;height:2px;border-radius:2px;
+background:linear-gradient(90deg,var(--g),var(--g2));
+}
+footer .fg > div > a:not(.logo){
+position:relative;width:fit-content;transition:color .25s,transform .25s;
+}
+footer .fg > div > a:not(.logo)::before{
+content:"›";position:absolute;left:-14px;opacity:0;color:var(--g2);transition:.25s;
+}
+footer .fg > div > a:not(.logo):hover{transform:translateX(12px);color:#fff}
+footer .fg > div > a:not(.logo):hover::before{opacity:1;left:-14px}
+.fg p{line-height:1.7;color:#aeb9de}
+.bdg span{
+background:rgba(255,255,255,.05);border-color:rgba(255,180,0,.28);color:#ffd27a;transition:.25s;
+}
+.bdg span:hover{background:rgba(255,180,0,.14);transform:translateY(-2px)}
+footer .fg .soc a{
+width:44px;height:44px;border-radius:14px;
+background:rgba(255,255,255,.06);
+}
+footer .fg .soc a:hover{
+background:linear-gradient(135deg,var(--g),var(--g2));
+box-shadow:0 10px 24px rgba(255,138,0,.4);
+}
+
+/* bottom bar */
+.fr{
+margin-top:56px;padding:24px 0 28px;border-top:0;position:relative;color:#8d99c0;
+}
+.fr::before{
+content:"";position:absolute;top:0;left:0;right:0;height:1px;
+background:linear-gradient(90deg,transparent,rgba(255,255,255,.22) 20%,rgba(255,255,255,.22) 80%,transparent);
+}
+.f-copy b{color:#fff;font-weight:600}
+.f-top{
+width:40px;height:40px;padding:0;justify-content:center;font-size:0;border-radius:50%;
+background:rgba(255,255,255,.06);
+}
+.f-top::before{content:"↑";font-size:18px;line-height:1}
+.f-top:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(255,138,0,.4)}
+
+@media(max-width:860px){
+.f-cta{padding:28px 24px;margin-bottom:44px}
+}
+@media(max-width:600px){
+footer{padding-top:56px}
+.f-cta{border-radius:20px;padding:24px 20px}
+.f-cta-a,.f-cta-a .f-btn{width:100%;justify-content:center}
+.fg{gap:30px}
+}
+@media(prefers-reduced-motion:reduce){
+footer *{transition:none!important}
+}
+
+/* ===== Footer v3 ===== */
+@property --fa{syntax:"<angle>";inherits:false;initial-value:0deg}
+.f-cta{position:relative;border:1px solid transparent;
+background:
+linear-gradient(#0d1740,#0a1232) padding-box,
+conic-gradient(from var(--fa),rgba(255,138,0,.1),#ffb400,rgba(255,138,0,.1) 40%,rgba(120,150,255,.5) 70%,rgba(255,138,0,.1)) border-box;
+animation:fspin 7s linear infinite}
+@keyframes fspin{to{--fa:360deg}}
+.f-cta::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+background:radial-gradient(420px 200px at 90% 0,rgba(255,138,0,.22),transparent 70%)}
+.f-cta>*{position:relative}
+
+footer .f-ic{display:flex;align-items:center;gap:10px}
+footer .f-ic svg{width:16px;height:16px;fill:var(--g2);flex:none}
+footer .fg > div > a.f-ic:hover{transform:translateX(6px)}
+footer .fg > div > a.f-ic::before{display:none}
+
+.f-strip{overflow:hidden;margin-top:54px;padding:14px 0;
+border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.f-track{display:flex;gap:26px;width:max-content;animation:fmarq 32s linear infinite;
+font:13px 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:#aab6e0}
+.f-track i{font-style:normal;color:var(--g2)}
+.f-strip:hover .f-track{animation-play-state:paused}
+@keyframes fmarq{to{transform:translateX(-50%)}}
+
+.f-mark{font-weight:700;letter-spacing:-.04em;line-height:.8;text-align:center;user-select:none;
+font-size:clamp(70px,19vw,250px);margin:34px 0 -8px;
+color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);
+background:linear-gradient(180deg,rgba(255,180,0,.22),transparent 80%);
+-webkit-background-clip:text;background-clip:text;
+-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);
+mask-image:linear-gradient(180deg,#000 30%,transparent);pointer-events:none}
+.fr{margin-top:0;padding-top:20px}
+.fr::before{display:none}
+
+@media(max-width:600px){.f-strip{margin-top:38px}.f-track{font-size:11.5px;gap:20px}}
+@media(prefers-reduced-motion:reduce){.f-cta,.f-track{animation:none!important}}
+
+/* ===== Footer: keep Services & Pages side by side ===== */
+@media(max-width:1024px){
+.fg{grid-template-columns:1fr 1fr;gap:34px 22px}
+.fg>div:first-child,.fg>div:last-child{grid-column:1 / -1}
+}
+@media(max-width:600px){
+.fg{grid-template-columns:1fr 1fr;gap:30px 16px}
+footer .fg > div > a:not(.logo){overflow-wrap:anywhere}
+footer .fg > div > a.f-ic{overflow-wrap:anywhere}
+}
+
+/* ===== FAQ: crisp, centered + / x icon ===== */
+summary{align-items:center}
+summary::after{
+content:"";
+flex:none;
+width:14px;height:14px;
+margin-right:4px;
+font-size:0;line-height:0;
+background:
+linear-gradient(var(--g),var(--g)) center/100% 2.5px no-repeat,
+linear-gradient(var(--g),var(--g)) center/2.5px 100% no-repeat;
+border-radius:2px;
+transform:rotate(0deg);
+transition:transform .25s ease;
+}
+details[open] summary::after{transform:rotate(45deg)}
+</style>
 </head>
 
 <body>
@@ -3006,18 +2726,19 @@ src="./photos/logo.png">
 
 <div class="role">
 <s></s>
-<span id="role">Web Developer</span>
+<span id="role">Laravel &amp; PHP Developer</span>
 <u></u>
 </div>
 
 <p class="lead">
-I turn ideas into <b>clean, thoughtful, and responsive</b>
-digital experiences, one line of code at a time.
+I build <b>business systems, online stores and fast websites</b>
+with Laravel, PHP and JavaScript: clean code, simple interfaces and no surprises.
 </p>
 
 <div class="cta">
 <a class="btn" href="#work">View my work &rarr;</a>
 <a class="btn o" href="#contact">Contact me</a>
+<a class="btn o" href="./Debojit-Khastagir-CV.pdf" download>Download CV &darr;</a>
 </div>
 </div>
 
@@ -3032,7 +2753,7 @@ digital experiences, one line of code at a time.
 <pre class="pane on mono"><span class="c">// Developer.php</span>
 <span class="k">class</span> <span class="o2">Developer</span> {
   <span class="k">public</span> $name = <span class="s">'Debojit Khastagir'</span>;
-  <span class="k">public</span> $role = <span class="s">'Web Developer'</span>;
+  <span class="k">public</span> $role = <span class="s">'Full Stack Developer'</span>;
   <span class="k">function</span> <span class="o2">build</span>($idea) {
     <span class="k">return</span> <span class="s">"$idea, shipped."</span>;
   }
@@ -3065,7 +2786,7 @@ digital experiences, one line of code at a time.
 <div class="about rv">
 
 <div class="photo">
-<img src="./photos/debojit.jpeg" alt="Debojit Khastagir">
+<img src="./photos/debojit.jpeg" alt="Debojit Khastagir" loading="lazy" decoding="async">
 <div class="fl"><b>Available</b>for new projects</div>
 </div>
 
@@ -3089,9 +2810,9 @@ so you always know where your project stands.
 </p>
 
 <div class="facts">
-<div><small>ROLE</small>Web Developer</div>
+<div><small>ROLE</small>Full Stack Developer</div>
 <div><small>FOCUS</small>Full Stack</div>
-<div><small>EDUCATION</small>Your degree / school</div>
+<div><small>WORKS</small>Remote · On-site</div>
 <div><small>LANGUAGES</small>Bangla, English</div>
 </div>
 
@@ -3146,11 +2867,11 @@ so you always know where your project stands.
 
 <article class="sn-it" data-i="1">
 <div class="sn-tx">
-<div class="sn-eb">CLIENT RATING</div>
-<b class="sn-n">—</b>
-<h3>Built on trust.</h3>
-<p>Quality work and clear communication.</p>
-<div class="sn-tags"><span>Quality work</span><span>Clear communication</span><span>Trust</span></div>
+<div class="sn-eb">COMMUNICATION</div>
+<b class="sn-n">Clear</b>
+<h3>No guesswork.</h3>
+<p>Quick replies and honest updates, so you always know where your project stands.</p>
+<div class="sn-tags"><span>Quick replies</span><span>Honest updates</span><span>Clear plan</span></div>
 </div>
 <div class="sn-art" aria-hidden="true"><svg viewBox="0 0 200 200" role="img" aria-label="Star and rosette"><g filter="url(#sn-sh)">
 <path d="M70 120 L50 178 L72 168 L88 184 L98 128 Z" fill="url(#sn-nv)"/><path d="M96 126 L112 184 L128 166 L150 176 L126 118 Z" fill="#34457a"/>
@@ -3163,8 +2884,8 @@ so you always know where your project stands.
 
 <article class="sn-it" data-i="2">
 <div class="sn-tx">
-<div class="sn-eb">PROJECTS</div>
-<b class="sn-n">—</b>
+<div class="sn-eb">FEATURED PROJECTS</div>
+<b class="sn-n"><span data-n="5">5</span></b>
 <h3>Real things, shipped.</h3>
 <p>Websites, dashboards and apps.</p>
 <div class="sn-tags"><span>Websites</span><span>Dashboards</span><span>Apps</span></div>
@@ -3315,29 +3036,11 @@ so you always know where your project stands.
 <div class="track" id="techTrackTwo"></div>
 </div>
 
-<div class="bars">
-<div class="bar" style="--w:90%"><div>HTML &amp; CSS<span>90%</span></div><i></i></div>
-<div class="bar" style="--w:85%"><div>JavaScript<span>85%</span></div><i></i></div>
-<div class="bar" style="--w:88%"><div>PHP &amp; Laravel<span>88%</span></div><i></i></div>
-<div class="bar" style="--w:80%"><div>MySQL &amp; databases<span>80%</span></div><i></i></div>
-<div class="bar" style="--w:86%"><div>Git &amp; GitHub<span>86%</span></div><i></i></div>
-<div class="bar" style="--w:78%"><div>APIs &amp; integrations<span>78%</span></div><i></i></div>
-</div>
-</div>
-</section>
-<!-- TRUST AND CLIENT FEEDBACK -->
-
-<section>
-<div class="wrap">
-<div class="tag mono">Trust</div>
-
-<div class="head">
-<h2>Client <span class="gr">feedback.</span></h2>
-<p>Comments from people I have worked with.</p>
-</div>
-
-<div class="marq">
-<div class="track" id="brandStrip"></div>
+<div class="skg rv">
+<div class="sk"><h3>Frontend</h3><p>Fast, accessible interfaces, built mobile-first.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive UI</span></div></div>
+<div class="sk"><h3>Backend</h3><p>Business logic, databases and secure APIs.</p><div class="chips"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST APIs</span></div></div>
+<div class="sk"><h3>Workflow</h3><p>Clean, versioned and easy to hand over.</p><div class="chips"><span>Git</span><span>GitHub</span><span>Postman</span><span>PSR standards</span></div></div>
+<div class="sk"><h3>Also familiar with</h3><p>Tools I reach for when a project needs them.</p><div class="chips"><span>React</span><span>Tailwind CSS</span><span>Node.js</span><span>Bootstrap</span><span>WordPress</span></div></div>
 </div>
 </div>
 </section>
@@ -3362,10 +3065,11 @@ so you always know where your project stands.
 <div class="pimg">
 <span class="pn">01</span>
 <img alt="Business Management System" draggable="false"
-src="https://placehold.co/800x500/0f1b3d/ffffff?text=Business+Management+System">
+src="./images/project-business-management-system.svg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f1b3d/ffffff?text=Project'">
 </div>
 <h3>Business Management System</h3>
 <p>Dashboard with roles, reports and invoicing.</p>
+<p class="pjm"><b>Role:</b> Full stack<br><b>Delivers:</b> One place to run daily operations</p>
 <div class="chips">
 <span>Laravel</span><span>MySQL</span>
 </div>
@@ -3374,10 +3078,11 @@ src="https://placehold.co/800x500/0f1b3d/ffffff?text=Business+Management+System"
 <div class="pimg">
 <span class="pn">02</span>
 <img alt="E-commerce Platform" draggable="false"
-src="https://placehold.co/800x500/8a4a00/ffffff?text=E-commerce+Platform">
+src="./images/project-e-commerce-platform.svg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f1b3d/ffffff?text=Project'">
 </div>
 <h3>E-commerce Platform</h3>
 <p>Storefront with cart, checkout and admin panel.</p>
+<p class="pjm"><b>Role:</b> Full stack<br><b>Delivers:</b> Browse, buy and manage orders in one flow</p>
 <div class="chips">
 <span>PHP</span><span>JavaScript</span>
 </div>
@@ -3386,10 +3091,11 @@ src="https://placehold.co/800x500/8a4a00/ffffff?text=E-commerce+Platform">
 <div class="pimg">
 <span class="pn">03</span>
 <img alt="Company Website" draggable="false"
-src="https://placehold.co/800x500/0b2a2f/ffffff?text=Company+Website">
+src="./images/project-company-website.svg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f1b3d/ffffff?text=Project'">
 </div>
 <h3>Company Website</h3>
 <p>Fast, responsive and SEO-ready.</p>
+<p class="pjm"><b>Role:</b> Frontend<br><b>Delivers:</b> A fast site that is easy to find</p>
 <div class="chips">
 <span>HTML</span><span>CSS</span><span>JavaScript</span>
 </div>
@@ -3398,10 +3104,11 @@ src="https://placehold.co/800x500/0b2a2f/ffffff?text=Company+Website">
 <div class="pimg">
 <span class="pn">04</span>
 <img alt="Learning Portal" draggable="false"
-src="https://placehold.co/800x500/2a1b5e/ffffff?text=Learning+Portal">
+src="./images/project-learning-portal.svg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f1b3d/ffffff?text=Project'">
 </div>
 <h3>Learning Portal</h3>
 <p>Courses, quizzes and progress tracking for students.</p>
+<p class="pjm"><b>Role:</b> Full stack<br><b>Delivers:</b> Courses, quizzes and progress in one portal</p>
 <div class="chips">
 <span>Laravel</span><span>JavaScript</span>
 </div>
@@ -3410,10 +3117,11 @@ src="https://placehold.co/800x500/2a1b5e/ffffff?text=Learning+Portal">
 <div class="pimg">
 <span class="pn">05</span>
 <img alt="Inventory &amp; POS" draggable="false"
-src="https://placehold.co/800x500/14343a/ffffff?text=Inventory+%26+POS">
+src="./images/project-inventory-pos.svg" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://placehold.co/800x500/0f1b3d/ffffff?text=Project'">
 </div>
 <h3>Inventory &amp; POS</h3>
 <p>Stock, sales and printable receipts for small shops.</p>
+<p class="pjm"><b>Role:</b> Full stack<br><b>Delivers:</b> Accurate stock and quicker checkout</p>
 <div class="chips">
 <span>PHP</span><span>MySQL</span>
 </div>
@@ -3477,9 +3185,14 @@ spellcheck="false">
 <section>
 <div class="wrap meet rv">
 
-<div class="vid">
-<div class="play">▶</div>
-<em>intro-video.mp4 · placeholder</em>
+<div class="vid vp">
+<div class="vp-h mono">now.md</div>
+<ul>
+<li><b>Building</b> modern web &amp; software</li>
+<li><b>Learning</b> something new every week</li>
+<li><b>Open to</b> projects &amp; full-time roles</li>
+<li><b>Speaks</b> Bangla &amp; English</li>
+</ul>
 </div>
 
 <div>
@@ -3490,8 +3203,7 @@ Hi, I’m <span class="gr">Debojit.</span>
 </h2>
 
 <p>
-A short introduction about how I work,
-what I enjoy building and how we can start.
+A quick look at what I’m up to right now, and how we can start working together.
 </p>
 
 <a class="btn" href="#contact">Contact me &rarr;</a>
@@ -3542,9 +3254,11 @@ what I enjoy building and how we can start.
 </div>
 </section>
 
-<!-- CLIENT COMMENTS -->
+<!-- CLIENT COMMENTS
+     Hidden until you have real quotes. To show it: delete the word "hidden" below,
+     then replace each quote, name and role with a real client's words (with permission). -->
 
-<section>
+<section id="reviews" hidden>
 <div class="wrap">
 
 <div class="tag mono" style="text-align:center">Client comments</div>
@@ -3555,49 +3269,7 @@ What clients <span class="gr">say.</span>
 
 <div class="rev rv">
 
-<!--
-HOW TO ADD A REAL CLIENT COMMENT (copy one block per client):
-1. Replace the quote with the exact words your client gave you (with their permission).
-2. Replace the initials in .av (e.g. "RA" for Rahim Ahmed).
-3. Replace Name, Role and Company with their real details.
-Remove the stars line if they did not give a rating.
--->
-
-<div class="rs on">
-<blockquote>Paste your first real client comment here.</blockquote>
-<cite>
-<i class="av" style="font-style:normal">AB</i>
-<div>
-<b>Client full name</b>
-<span>Role · Company</span>
-<span class="stars" aria-label="5 out of 5">★★★★★</span>
-</div>
-</cite>
-</div>
-
-<div class="rs">
-<blockquote>Paste your second real client comment here.</blockquote>
-<cite>
-<i class="av" style="font-style:normal">CD</i>
-<div>
-<b>Client full name</b>
-<span>Role · Company</span>
-<span class="stars" aria-label="5 out of 5">★★★★★</span>
-</div>
-</cite>
-</div>
-
-<div class="rs">
-<blockquote>Paste your third real client comment here.</blockquote>
-<cite>
-<i class="av" style="font-style:normal">EF</i>
-<div>
-<b>Client full name</b>
-<span>Role · Company</span>
-<span class="stars" aria-label="5 out of 5">★★★★★</span>
-</div>
-</cite>
-</div>
+<div id="revSlides"></div>
 
 <div class="rc">
 <button id="pv">←</button>
@@ -3641,7 +3313,7 @@ We talk through goals and scope, then I send a clear plan.
 <details>
 <summary>How long does a project take?</summary>
 <p>
-It depends on the features and complexity of the project.
+As a rough guide, a website takes about 1–2 weeks and a full web application 3–6 weeks. After our first chat I send a realistic plan and timeline.
 </p>
 </details>
 
@@ -3708,8 +3380,8 @@ rel="noopener noreferrer">
 </div>
 </a>
 
-<a class="row"
-href="https://www.linkedin.com/"
+<a class="row" data-social="linkedin"
+href="#"
 target="_blank"
 rel="noopener noreferrer">
 <i>in</i>
@@ -3727,7 +3399,7 @@ Phone and WhatsApp details are kept private.
 
 <!-- CONTACT FORM -->
 
-<form class="r" onsubmit="return false">
+<form class="r" id="cf" novalidate>
 
 <h3>Start a conversation</h3>
 
@@ -3735,12 +3407,12 @@ Phone and WhatsApp details are kept private.
 
 <label>
 Full name
-<input class="f" placeholder="Your full name">
+<input class="f" id="cfn" name="name" placeholder="Your full name" autocomplete="name" required>
 </label>
 
 <label>
 Email
-<input class="f" type="email" placeholder="you@example.com">
+<input class="f" id="cfe" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
 </label>
 
 <div>
@@ -3748,16 +3420,16 @@ Email
 
 <div class="pills">
 
-<input type="radio" name="t" id="t1" checked>
+<input type="radio" name="t" id="t1" value="Website" checked>
 <label for="t1">Website</label>
 
-<input type="radio" name="t" id="t2">
+<input type="radio" name="t" id="t2" value="Web app">
 <label for="t2">Web app</label>
 
-<input type="radio" name="t" id="t3">
+<input type="radio" name="t" id="t3" value="Backend / API">
 <label for="t3">Backend / API</label>
 
-<input type="radio" name="t" id="t4">
+<input type="radio" name="t" id="t4" value="Other">
 <label for="t4">Other</label>
 
 </div>
@@ -3765,15 +3437,15 @@ Email
 
 <label>
 Message
-<textarea placeholder="What would you like to build?"></textarea>
+<textarea id="cfm" name="message" placeholder="What would you like to build?" required></textarea>
 </label>
 
-<button class="btn" type="button"
+<button class="btn" type="submit" id="cfs"
 style="background:#0f1b3d;color:#fff;box-shadow:none">
 Send message &rarr;
 </button>
 
-<p class="nt">Demo form — it doesn't send yet.</p>
+<p class="nt" id="cfst" role="status" aria-live="polite">Opens your email app with everything filled in, ready to send.</p>
 
 </form>
 
@@ -3781,107 +3453,35 @@ Send message &rarr;
 </div>
 </section>
 
-<!-- PRACTICE ARENA -->
+<!-- AI ASSISTANT -->
 
-<section id="arena">
+<section id="assistant">
 <div class="wrap">
 
-<div class="ar-head rv">
-<div class="tag mono">Practice arena</div>
-<h2>Don’t just look. <span class="gr">Try the practice arena.</span></h2>
-<p>This is the real problem screen. Edit the code, hit Run, and watch it judge you.</p>
+<div class="ai-head rv">
+<div class="tag mono">Ask me anything</div>
+<h2>Meet my <span class="gr">AI assistant.</span></h2>
+<p>Ask about my skills, projects, process and availability. It answers instantly, any time of day.</p>
 </div>
 
-<div class="ar rv" id="ar">
-
-<div class="ar-top">
-<a class="ar-back" href="#work" aria-label="Back to my work"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
-<span class="ar-title" id="arTitle">Add 2 Integers</span>
-<span class="ar-badge" id="arBadge">EASY</span>
-<div class="ar-nav">
-<button class="ar-nb" id="arPrev" type="button"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M10 1v10L2 6z"/></svg>Prev</button>
-<button class="ar-nb" id="arNext" type="button">Next<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1v10l8-5z"/></svg></button>
-</div>
-</div>
-
-<div class="ar-grid">
-
-<div class="ar-card ar-left">
-<div class="ar-tabs" role="tablist">
-<button class="ar-tab on" role="tab" type="button" data-lt="desc"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Description</button>
-<button class="ar-tab" role="tab" type="button" data-lt="sub"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>Submissions</button>
-<span class="ar-botw" aria-hidden="true">
-<svg class="ar-bot idle" id="arBot" viewBox="0 0 64 52" width="50" height="42">
-<ellipse cx="32" cy="49" rx="15" ry="2.5" fill="rgba(15,27,61,.16)"/>
-<rect x="1.5" y="19" width="6" height="12" rx="3" fill="#cfd3de"/>
-<rect x="56.5" y="19" width="6" height="12" rx="3" fill="#cfd3de"/>
-<rect x="6" y="6" width="52" height="38" rx="17" fill="#0d0e13" stroke="#a9afbd" stroke-width="2.5"/>
-<g id="arEyes">
-<g class="e-idle"><ellipse class="eye" cx="23" cy="24" rx="4.6" ry="5.4" fill="#ffe34d"/><ellipse class="eye" cx="41" cy="24" rx="4.6" ry="5.4" fill="#ffe34d"/></g>
-<g class="e-happy"><path d="M18.5 27Q23 19 27.5 27M36.5 27Q41 19 45.5 27" stroke="#ffe34d" stroke-width="3" fill="none" stroke-linecap="round"/></g>
-<path class="m-smile" d="M25 33Q32 39 39 33" stroke="#ffe34d" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-<path class="m-sad" d="M26 37Q32 31 38 37" stroke="#ffe34d" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</g>
-</svg>
-<span class="ar-say" id="arSay">Ready when you are</span>
-</span>
-</div>
-<div class="ar-pane" id="arDesc"></div>
-<div class="ar-pane" id="arSub" hidden></div>
-</div>
-
-<div class="ar-right">
-
-<div class="ar-card ar-code" id="arCode">
-<div class="ar-tabs"><span class="ar-tab on" style="cursor:default"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg>Code</span></div>
-<div class="ar-tool">
-<span class="ar-lang">Python</span>
-<span class="ar-ic">
-<button class="ar-ib" id="arTheme" type="button" aria-label="Toggle dark editor" title="Dark / light"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
-<button class="ar-ib" id="arFs" type="button" aria-label="Toggle full screen" title="Full screen"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-<button class="ar-ib" id="arReset" type="button" aria-label="Reset code" title="Reset code"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></button>
-</span>
-</div>
-<div class="ar-ed">
-<div class="ar-edin">
-<div class="ar-gut" id="arGut" aria-hidden="true"></div>
-<div class="ar-cw">
-<pre class="ar-hl" id="arHl" aria-hidden="true"></pre>
-<textarea class="ar-ta" id="arTa" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Python code editor"></textarea>
-</div>
-</div>
-</div>
-<div class="ar-foot">
-<span class="ar-hint">Ctrl/⌘ + Enter to run</span>
-<button class="ar-b ar-run" id="arRun" type="button">Run</button>
-<button class="ar-b ar-sbm" id="arSbm" type="button">Submit</button>
+<div class="ai rv" id="ai">
+<aside class="ai-side">
+<div class="ai-orb" aria-hidden="true">D</div>
+<div class="ai-id"><h3>Debojit’s Assistant</h3><div class="ai-on">Online · replies instantly</div></div>
+<ul class="ai-topics"><li>Skills &amp; tech stack</li><li>Projects &amp; services</li><li>How a project works</li><li>Timelines &amp; support</li><li>Availability</li><li>General knowledge &amp; math</li><li>Friendly chat &amp; recommendations</li></ul>
+<p class="ai-note">Work answers come from this portfolio. General knowledge uses built-in facts and Wikipedia.</p>
+</aside>
+<div class="ai-chat">
+<div class="ai-top"><span>Chat with the assistant</span><button type="button" id="aiReset">New chat</button></div>
+<div class="ai-log" id="aiLog" role="log" aria-live="polite" aria-label="Chat messages"></div>
+<div class="ai-chips" id="aiChips"></div>
+<form class="ai-form" id="aiForm" autocomplete="off">
+<input id="aiIn" type="text" maxlength="300" placeholder="Ask about Debojit’s work…" aria-label="Your question">
+<button type="submit" aria-label="Send"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+</form>
 </div>
 </div>
 
-<div class="ar-card ar-cases">
-<div class="ar-btabs" role="tablist">
-<button class="ar-tab on" role="tab" type="button" data-bt="sample"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Sample Cases</button>
-<button class="ar-tab" role="tab" type="button" data-bt="tests"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h11M10 12h11M10 18h11M3 6l1.5 1.5L7 5M3 12l1.5 1.5L7 11M3 18l1.5 1.5L7 17"/></svg>Test Cases</button>
-<button class="ar-tab" role="tab" type="button" data-bt="custom"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Custom Cases</button>
-<button class="ar-tab" role="tab" type="button" data-bt="results"><svg class="ar-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l6 6-6 6M12 19h8"/></svg>Test Results</button>
-</div>
-<div class="ar-pane" id="arSample"></div>
-<div class="ar-pane" id="arTests" hidden></div>
-<div class="ar-pane" id="arCustom" hidden>
-<div class="ar-lbl">Your input</div>
-<textarea class="ar-ta2" id="arCin" spellcheck="false" aria-label="Custom input">3
-4</textarea>
-<button class="ar-sm" id="arCrun" type="button">Run with this input</button>
-<div class="ar-lbl o">Output</div>
-<div class="ar-io o" id="arCout">Output appears here.</div>
-</div>
-<div class="ar-pane" id="arResults" hidden></div>
-</div>
-
-</div>
-</div>
-
-</div>
 </div>
 </section>
 
@@ -3892,13 +3492,24 @@ Send message &rarr;
 <footer>
 <div class="wrap">
 
+<div class="f-cta">
+<div class="f-cta-t">
+<span class="f-kick mono">LET'S WORK TOGETHER</span>
+<h3>Have a project in mind?<br>Let's build something great.</h3>
+</div>
+<div class="f-cta-a">
+<a class="f-btn" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+<a class="f-btn ghost" href="mailto:debojitkhastagir@gmail.com">Email me</a>
+</div>
+</div>
+
 <div class="fg">
 
 <div>
 
 <a class="logo" href="#top">
 <img class="logo-img" alt="Debojit logo"
-src="./photos/white logo.png">
+src="./photos/white logo.png" loading="lazy" decoding="async">
 </a>
 
 <p>
@@ -3935,10 +3546,14 @@ and reliable websites and software.
 
 <div>
 <h4>GET IN TOUCH</h4>
-<a href="mailto:debojitkhastagir@gmail.com">
+<a class="f-ic" href="mailto:debojitkhastagir@gmail.com">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13zm2.3.5L12 11.9 19.7 6H4.3z"/></svg>
 debojitkhastagir@gmail.com
 </a>
-<a href="#contact">Start a project</a>
+<a class="f-ic" href="#contact">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>
+Start a project
+</a>
 
 <!-- Replace each "#" below with your real profile link. Delete any icon you don't use. -->
 <div class="soc" aria-label="Social media">
@@ -3947,7 +3562,7 @@ debojitkhastagir@gmail.com
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
 </a>
 
-<a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+<a href="#" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
 </a>
 
@@ -3972,11 +3587,20 @@ debojitkhastagir@gmail.com
 
 </div>
 
+<div class="f-strip" aria-hidden="true">
+<div class="f-track">
+<span>PHP</span><i>✦</i><span>Laravel</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Git</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Frontend</span><i>✦</i><span>Backend</span><i>✦</i><span>Full Stack</span><i>✦</i>
+<span>PHP</span><i>✦</i><span>Laravel</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Git</span><i>✦</i><span>REST APIs</span><i>✦</i><span>Frontend</span><i>✦</i><span>Backend</span><i>✦</i><span>Full Stack</span><i>✦</i>
+</div>
+</div>
+
+<div class="f-mark" aria-hidden="true">DEBOJIT</div>
+
 <div class="fr">
-<span>© 2026 Debojit Khastagir. All rights reserved.</span>
+<span class="f-copy">© 2026 <b>Debojit Khastagir</b>. All rights reserved.</span>
 <div class="fl2">
 <span class="mono">Built with PHP · JS · Laravel</span>
-<a class="f-top" href="#top">Back to top ↑</a>
+<a class="f-top" href="#top" aria-label="Back to top" title="Back to top">Back to top ↑</a>
 </div>
 </div>
 
@@ -4194,10 +3818,10 @@ fillAnimatedTrack('brandStrip',techs);
 /* HERO TYPING ANIMATION */
 
 const roles = [
-'Web Developer',
+'Laravel & PHP Developer',
 'Full Stack Developer',
-'Frontend Engineer',
-'Backend Developer'
+'Backend Developer',
+'Frontend Developer'
 ];
 
 let roleIndex = 0;
@@ -4231,7 +3855,7 @@ roleIndex = (roleIndex + 1) % roles.length;
 }
 
 roleElement.textContent =
-roles[roleIndex].slice(0,charIndex);
+roles[roleIndex].slice(0,charIndex) || '\u200b';
 
 },90);
 
@@ -4307,7 +3931,7 @@ skills:
 'Frontend : HTML, CSS, JavaScript\nBackend  : PHP, Laravel, MySQL\nTools    : Git, GitHub, APIs',
 
 projects:
-'1. Business Management System\n2. E-commerce Platform\n3. Company Website',
+'1. Business Management System\n2. E-commerce Platform\n3. Company Website\n4. Learning Portal\n5. Inventory & POS',
 
 contact:
 'Email : debojitkhastagir@gmail.com\nGitHub : github.com/debojit-dev-bd\nLinkedIn : Debojit Khastagir'
@@ -4376,6 +4000,35 @@ run(button.textContent);
 
 /* CLIENT COMMENTS SLIDER */
 
+/* CLIENT COMMENTS
+   Add real comments below, with the client's permission, and the section appears by itself.
+   While the list is empty the whole section stays hidden, so no placeholder text is ever shown.
+   Example:
+   {quote:'Exact words from your client.', name:'Rahim Ahmed', role:'Owner · Rahim Traders', stars:5}
+   (leave out stars if they gave no rating) */
+const REVIEWS = [
+];
+
+(function(){
+const sec = document.getElementById('reviews');
+const box = document.getElementById('revSlides');
+if(!sec || !box || !REVIEWS.length) return;
+REVIEWS.forEach(function(r,i){
+const d = document.createElement('div'); d.className = 'rs' + (i === 0 ? ' on' : '');
+const q = document.createElement('blockquote'); q.textContent = r.quote; d.appendChild(q);
+const c = document.createElement('cite');
+const av = document.createElement('i'); av.className = 'av'; av.style.fontStyle = 'normal';
+av.textContent = String(r.name || '?').split(/\s+/).slice(0,2).map(function(w){return w.charAt(0)}).join('').toUpperCase();
+const w = document.createElement('div');
+const b = document.createElement('b'); b.textContent = r.name || ''; w.appendChild(b);
+if(r.role){const sp = document.createElement('span'); sp.textContent = r.role; w.appendChild(sp);}
+if(r.stars){const st = document.createElement('span'); st.className = 'stars'; st.setAttribute('aria-label', r.stars + ' out of 5'); st.textContent = '\u2605'.repeat(r.stars); w.appendChild(st);}
+c.appendChild(av); c.appendChild(w); d.appendChild(c); box.appendChild(d);
+});
+if(REVIEWS.length < 2){const rc = sec.querySelector('.rc'); if(rc) rc.style.display = 'none';}
+sec.hidden = false;
+})();
+
 let slideIndex = 0;
 
 const slides = $('.rs');
@@ -4402,9 +4055,11 @@ document.getElementById('nx').onclick = function(){
 showSlide(slideIndex + 1);
 };
 
+if(slides.length > 1){
 setInterval(function(){
 showSlide(slideIndex + 1);
 },7000);
+}
 
 
 /* HIRE ME DIALOG */
@@ -4601,7 +4256,8 @@ if(!still){
 </script>
 
 <script>
-/* NUMBERS · spider-web dot grid (follows the mouse) */
+
+/* NUMBERS · living spider-web (spring physics, sagging silk threads, ripples) */
 (function(){
 var sec = document.getElementById('numbers');
 if(!sec) return;
@@ -4615,10 +4271,14 @@ sec.insertBefore(cv, sec.firstChild);
 sec.classList.add('has-web');
 var ctx = cv.getContext('2d');
 
-var GAP = 34, OFF = 17, RAD = 210, PULL = .26;
+var GAP = 34, OFF = 17, RAD = 230, PULL = .30;
+var K = .12, DAMP = .87, COUPLE = .10;
+var TAU = 6.2832;
 var W = 0, H = 0, dpr = 1, cols = 0, rows = 0, n = 0;
-var hx, hy, x, y, vx, vy, F;
-var mx = 0, my = 0, lastX = 0, lastY = 0, s = 0, inside = false, raf = 0;
+var hx, hy, x, y, vx, vy, F, E;
+var mx = 0, my = 0, pmx = 0, pmy = 0, lastX = 0, lastY = 0;
+var s = 0, inside = false, raf = 0;
+var ripples = [];
 
 function build(){
   W = sec.clientWidth; H = sec.clientHeight;
@@ -4631,7 +4291,7 @@ function build(){
   hx = new Float32Array(n); hy = new Float32Array(n);
   x = new Float32Array(n);  y = new Float32Array(n);
   vx = new Float32Array(n); vy = new Float32Array(n);
-  F = new Float32Array(n);
+  F = new Float32Array(n);  E = new Float32Array(n);
   for(var r = 0; r < rows; r++){
     for(var c = 0; c < cols; c++){
       var i = r * cols + c;
@@ -4642,23 +4302,40 @@ function build(){
   frame();
 }
 
+function mixc(a, b, t){ return Math.round(a + (b - a) * t); }
+
 function frame(){
   raf = 0;
+  var now = performance.now();
   var rc = sec.getBoundingClientRect();
   var tx = lastX - rc.left, ty = lastY - rc.top;
-  if(inside && s < .02){ mx = tx; my = ty; }
-  mx += (tx - mx) * .22;
-  my += (ty - my) * .22;
-  s += ((inside ? 1 : 0) - s) * .09;
+  if(inside && s < .02){ mx = pmx = tx; my = pmy = ty; }
+  pmx = mx; pmy = my;
+  mx += (tx - mx) * .2;
+  my += (ty - my) * .2;
+  s += ((inside ? 1 : 0) - s) * .08;
   if(!inside && s < .01) s = 0;
+
+  /* cursor velocity: dragging through the web leaves a wake */
+  var cvx = Math.max(-40, Math.min(40, mx - pmx));
+  var cvy = Math.max(-40, Math.min(40, my - pmy));
 
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, W, H);
 
-  var moving = false, i, dx, dy, d, f, gx, gy;
-  var rest = [], act = [];
+  var i, dx, dy, d, f, gx, gy, k;
   var R2 = RAD * RAD;
 
+  /* alive ripples (click shockwaves) */
+  var rl = [];
+  for(i = 0; i < ripples.length; i++){
+    var rp = ripples[i], age = now - rp.t;
+    if(age < 1200) rl.push({x: rp.x, y: rp.y, r: age * .5, a: 1 - age / 1200});
+  }
+  ripples = ripples.filter(function(q){ return now - q.t < 1200; });
+
+  /* ---- physics pass 1: forces ---- */
+  var moving = rl.length > 0;
   for(i = 0; i < n; i++){
     dx = mx - hx[i]; dy = my - hy[i];
     f = 0; gx = hx[i]; gy = hy[i];
@@ -4667,81 +4344,174 @@ function frame(){
       if(d < R2){
         d = Math.sqrt(d);
         f = 1 - d / RAD;
+        f = f * f * (3 - 2 * f);               /* smoothstep falloff */
         gx += dx * f * PULL * s;
         gy += dy * f * PULL * s;
+        /* wake from cursor movement */
+        vx[i] += cvx * f * f * .10 * s;
+        vy[i] += cvy * f * f * .10 * s;
       }
     }
     F[i] = f * s;
-    var ex = gx - x[i], ey = gy - y[i];
-    if(Math.abs(ex) > .02 || Math.abs(ey) > .02 || Math.abs(vx[i]) > .02 || Math.abs(vy[i]) > .02){
-      vx[i] = (vx[i] + ex * .17) * .72;
-      vy[i] = (vy[i] + ey * .17) * .72;
-      x[i] += vx[i]; y[i] += vy[i];
-      moving = true;
-    } else {
-      x[i] = gx; y[i] = gy; vx[i] = vy[i] = 0;
+
+    /* neighbours share their displacement, so waves travel through the net */
+    var c0 = i % cols, r0 = (i / cols) | 0, ax = 0, ay = 0, cnt = 0, j;
+    if(c0 > 0){ j = i - 1; ax += x[j] - hx[j]; ay += y[j] - hy[j]; cnt++; }
+    if(c0 < cols - 1){ j = i + 1; ax += x[j] - hx[j]; ay += y[j] - hy[j]; cnt++; }
+    if(r0 > 0){ j = i - cols; ax += x[j] - hx[j]; ay += y[j] - hy[j]; cnt++; }
+    if(r0 < rows - 1){ j = i + cols; ax += x[j] - hx[j]; ay += y[j] - hy[j]; cnt++; }
+    ax = ax / cnt - (x[i] - hx[i]);
+    ay = ay / cnt - (y[i] - hy[i]);
+
+    vx[i] = (vx[i] + (gx - x[i]) * K + ax * COUPLE) * DAMP;
+    vy[i] = (vy[i] + (gy - y[i]) * K + ay * COUPLE) * DAMP;
+
+    /* shockwave rings */
+    for(var q = 0; q < rl.length; q++){
+      var ex = hx[i] - rl[q].x, ey = hy[i] - rl[q].y;
+      var ed = Math.sqrt(ex * ex + ey * ey) || 1;
+      var dl = Math.abs(ed - rl[q].r);
+      if(dl < 44){
+        var amp = (1 - dl / 44) * rl[q].a * 2.6;
+        vx[i] += ex / ed * amp; vy[i] += ey / ed * amp;
+      }
     }
-    if(F[i] > 0 || x[i] !== hx[i] || y[i] !== hy[i]) act.push(i); else rest.push(i);
+  }
+
+  /* ---- physics pass 2: integrate ---- */
+  var rest = [], act = [];
+  for(i = 0; i < n; i++){
+    x[i] += vx[i]; y[i] += vy[i];
+    var ox = x[i] - hx[i], oy = y[i] - hy[i];
+    var disp = Math.sqrt(ox * ox + oy * oy);
+    var spd = Math.abs(vx[i]) + Math.abs(vy[i]);
+    if(disp < .03 && spd < .03 && F[i] === 0){
+      x[i] = hx[i]; y[i] = hy[i]; vx[i] = vy[i] = 0; E[i] = 0;
+      rest.push(i);
+    } else {
+      moving = true;
+      E[i] = Math.max(F[i], Math.min(1, disp * .16) * .75);
+      act.push(i);
+    }
   }
 
   /* resting dots, one batched path */
   ctx.fillStyle = 'rgba(15,27,61,.17)';
   ctx.beginPath();
   for(i = 0; i < rest.length; i++){
-    var k = rest[i];
+    k = rest[i];
     ctx.moveTo(x[k] + 1.3, y[k]);
-    ctx.arc(x[k], y[k], 1.3, 0, 6.2832);
+    ctx.arc(x[k], y[k], 1.3, 0, TAU);
   }
   ctx.fill();
 
   if(act.length){
-    ctx.lineWidth = 1;
+    ctx.lineCap = 'round';
 
-    /* the net: faint threads between neighbouring dots */
+    /* ---- silk grid threads: gentle sag + breeze, navy fading to amber ---- */
+    ctx.lineWidth = 1;
     for(i = 0; i < act.length; i++){
-      var a = act[i], c0 = a % cols, r0 = (a / cols) | 0;
-      if(F[a] <= .01) continue;
-      for(var q = 0; q < 2; q++){
-        var b = q ? (r0 + 1 < rows ? a + cols : -1) : (c0 + 1 < cols ? a + 1 : -1);
-        if(b < 0 || F[b] <= .01) continue;
-        var al = Math.min(F[a], F[b]) * .5;
-        ctx.strokeStyle = 'rgba(15,27,61,' + al.toFixed(3) + ')';
-        ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[b], y[b]); ctx.stroke();
+      var a = act[i], ca = a % cols, ra = (a / cols) | 0;
+      if(E[a] <= .02) continue;
+      for(var qq = 0; qq < 2; qq++){
+        var b = qq ? (ra + 1 < rows ? a + cols : -1) : (ca + 1 < cols ? a + 1 : -1);
+        if(b < 0 || E[b] <= .02) continue;
+        var w = Math.min(E[a], E[b]);
+        var warm = Math.min(F[a], F[b]);
+        var mxp = (x[a] + x[b]) / 2, myp = (y[a] + y[b]) / 2;
+        var seg = Math.sqrt((x[b]-x[a])*(x[b]-x[a]) + (y[b]-y[a])*(y[b]-y[a]));
+        var sag = seg * .07 + 1.2 + Math.sin(now * .002 + a * .41) * 1.4 * w;
+        ctx.strokeStyle = 'rgba(' + mixc(15, 255, warm * .85) + ',' + mixc(27, 138, warm * .85) + ',' +
+          mixc(61, 20, warm * .85) + ',' + (.10 + w * .45).toFixed(3) + ')';
+        ctx.lineWidth = .7 + w * .7;
+        ctx.beginPath();
+        ctx.moveTo(x[a], y[a]);
+        ctx.quadraticCurveTo(mxp, myp + sag, x[b], y[b]);
+        ctx.stroke();
       }
     }
 
-    /* the spokes: threads from the cursor to every dot nearby */
+    /* ---- spokes: silk threads from the hub to nearby anchor points ---- */
+    var sp = [];
     for(i = 0; i < act.length; i++){
       var p = act[i];
-      if(F[p] <= .02) continue;
-      var g = ctx.createLinearGradient(mx, my, x[p], y[p]);
-      g.addColorStop(0, 'rgba(255,138,0,' + (F[p] * .15).toFixed(3) + ')');
-      g.addColorStop(1, 'rgba(255,138,0,' + Math.min(.85, F[p] * 1.1).toFixed(3) + ')');
+      if(F[p] <= .06) continue;
+      var sx = x[p] - mx, sy = y[p] - my;
+      var sl = Math.sqrt(sx * sx + sy * sy) || 1;
+      var off = Math.sin(now * .0017 + p * .9) * 3.2 * F[p] + sl * .035;
+      sp.push({
+        p: p,
+        cx: (mx + x[p]) / 2 + (-sy / sl) * off,
+        cy: (my + y[p]) / 2 + (sx / sl) * off + sl * .03
+      });
+    }
+    /* soft halo under every spoke, one batched path */
+    ctx.strokeStyle = 'rgba(255,138,0,.055)';
+    ctx.lineWidth = 3.2;
+    ctx.beginPath();
+    for(i = 0; i < sp.length; i++){
+      ctx.moveTo(mx, my);
+      ctx.quadraticCurveTo(sp[i].cx, sp[i].cy, x[sp[i].p], y[sp[i].p]);
+    }
+    ctx.stroke();
+    /* bright core */
+    for(i = 0; i < sp.length; i++){
+      var t = sp[i], pp = t.p;
+      var g = ctx.createLinearGradient(mx, my, x[pp], y[pp]);
+      g.addColorStop(0, 'rgba(255,200,120,' + (F[pp] * .22).toFixed(3) + ')');
+      g.addColorStop(.55, 'rgba(255,138,0,' + (F[pp] * .5).toFixed(3) + ')');
+      g.addColorStop(1, 'rgba(255,120,0,' + Math.min(.9, F[pp] * 1.15).toFixed(3) + ')');
       ctx.strokeStyle = g;
-      ctx.beginPath(); ctx.moveTo(mx, my); ctx.lineTo(x[p], y[p]); ctx.stroke();
+      ctx.lineWidth = .6 + F[pp] * .7;
+      ctx.beginPath();
+      ctx.moveTo(mx, my);
+      ctx.quadraticCurveTo(t.cx, t.cy, x[pp], y[pp]);
+      ctx.stroke();
     }
 
-    /* dots: grow and warm up near the cursor */
+    /* ---- dew-drop beads at the anchors ---- */
     for(i = 0; i < act.length; i++){
-      var m = act[i], ff = F[m];
-      ctx.fillStyle = ff > .02
-        ? 'rgba(255,' + Math.round(138 + 40 * (1 - ff)) + ',' + Math.round(60 * (1 - ff)) + ',' + (.3 + ff * .65).toFixed(3) + ')'
-        : 'rgba(15,27,61,.17)';
-      ctx.beginPath();
-      ctx.arc(x[m], y[m], 1.3 + ff * 2.1, 0, 6.2832);
-      ctx.fill();
+      var m = act[i], ff = F[m], ee = E[m];
+      var rad = 1.3 + ff * 2.5 + ee * .6;
+      if(ff > .02){
+        ctx.fillStyle = 'rgba(255,' + mixc(138, 175, 1 - ff) + ',' + mixc(0, 60, 1 - ff) + ',' + (.35 + ff * .6).toFixed(3) + ')';
+      } else {
+        ctx.fillStyle = 'rgba(15,27,61,' + (.17 + ee * .25).toFixed(3) + ')';
+      }
+      ctx.beginPath(); ctx.arc(x[m], y[m], rad, 0, TAU); ctx.fill();
+      if(ff > .35){
+        ctx.strokeStyle = 'rgba(255,138,0,' + (ff * .28).toFixed(3) + ')';
+        ctx.lineWidth = 1;
+        ctx.beginPath(); ctx.arc(x[m], y[m], rad + 2.6, 0, TAU); ctx.stroke();
+        ctx.fillStyle = 'rgba(255,255,255,' + (ff * .85).toFixed(3) + ')';
+        ctx.beginPath(); ctx.arc(x[m] - rad * .32, y[m] - rad * .32, rad * .34, 0, TAU); ctx.fill();
+      }
     }
   }
 
-  /* soft glow at the cursor */
+  /* ---- hub glow: layered bloom, pulsing ring, bright core ---- */
   if(s > .01){
-    var rg = ctx.createRadialGradient(mx, my, 0, mx, my, 70);
-    rg.addColorStop(0, 'rgba(255,138,0,' + (.16 * s).toFixed(3) + ')');
+    var pulse = Math.sin(now * .004);
+    var rg = ctx.createRadialGradient(mx, my, 0, mx, my, 95);
+    rg.addColorStop(0, 'rgba(255,150,20,' + (.26 * s).toFixed(3) + ')');
+    rg.addColorStop(.45, 'rgba(255,138,0,' + (.09 * s).toFixed(3) + ')');
     rg.addColorStop(1, 'rgba(255,138,0,0)');
     ctx.fillStyle = rg;
-    ctx.fillRect(mx - 70, my - 70, 140, 140);
-    ctx.fillStyle = 'rgba(255,138,0,' + (.9 * s).toFixed(3) + ')';
-    ctx.beginPath(); ctx.arc(mx, my, 2.4, 0, 6.2832); ctx.fill();
+    ctx.fillRect(mx - 95, my - 95, 190, 190);
+    ctx.strokeStyle = 'rgba(255,138,0,' + ((.45 - pulse * .12) * s).toFixed(3) + ')';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.arc(mx, my, 8 + pulse * 1.6, 0, TAU); ctx.stroke();
+    ctx.fillStyle = 'rgba(255,138,0,' + (.95 * s).toFixed(3) + ')';
+    ctx.beginPath(); ctx.arc(mx, my, 3, 0, TAU); ctx.fill();
+    ctx.fillStyle = 'rgba(255,255,255,' + (.9 * s).toFixed(3) + ')';
+    ctx.beginPath(); ctx.arc(mx - .8, my - .8, 1, 0, TAU); ctx.fill();
+  }
+
+  /* click shockwave ring */
+  for(i = 0; i < rl.length; i++){
+    ctx.strokeStyle = 'rgba(255,138,0,' + (rl[i].a * .35).toFixed(3) + ')';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(rl[i].x, rl[i].y, rl[i].r, 0, TAU); ctx.stroke();
   }
 
   if(inside || s > 0 || moving) raf = requestAnimationFrame(frame);
@@ -4753,6 +4523,12 @@ sec.addEventListener('pointermove', function(e){
   lastX = e.clientX; lastY = e.clientY; inside = true; wake();
 });
 sec.addEventListener('pointerleave', function(){ inside = false; wake(); });
+sec.addEventListener('pointerdown', function(e){
+  var rc = sec.getBoundingClientRect();
+  if(ripples.length > 3) ripples.shift();
+  ripples.push({x: e.clientX - rc.left, y: e.clientY - rc.top, t: performance.now()});
+  wake();
+});
 window.addEventListener('scroll', function(){ if(inside) wake(); }, {passive:true});
 
 var pending = 0;
@@ -4778,7 +4554,7 @@ var now = document.getElementById('wkNow');
 var glow = document.getElementById('wkGlow');
 var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-var cur = 0, target = 0, shown = -1;
+var cur = 0, target = 0, vcur = 0, shown = -1;
 var dragging = false, moved = false, hover = false, vis = false, focused = false;
 var raf = 0, last = 0;
 var tiltX = 0, tiltY = 0, tgtX = 0, tgtY = 0;
@@ -4821,12 +4597,10 @@ function layout(){
     c.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,' + z.toFixed(1) + 'px) rotateX(' +
       rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg) scale(' + sc.toFixed(3) + ')';
     c.style.opacity = op.toFixed(3);
-    c.style.zIndex = String(50 - Math.round(a * 10));
-    c.style.visibility = op < .01 ? 'hidden' : 'visible';
-    c.style.pointerEvents = op < .05 ? 'none' : 'auto';
-    c.style.setProperty('--o', off.toFixed(3));
-    c.classList.toggle('on', a < .5);
-    c.setAttribute('aria-hidden', a < .5 ? 'false' : 'true');
+    var zz = String(50 - Math.round(a * 10)); if(c.__z !== zz){ c.style.zIndex = zz; c.__z = zz; }
+    var vv = op < .01 ? 'hidden' : 'visible'; if(c.__v !== vv){ c.style.visibility = vv; c.__v = vv; }
+    var pe = op < .05 ? 'none' : 'auto'; if(c.__p !== pe){ c.style.pointerEvents = pe; c.__p = pe; }
+    var onn = a < .5; if(c.__on !== onn){ c.classList.toggle('on', onn); c.setAttribute('aria-hidden', onn ? 'false' : 'true'); c.__on = onn; }
   });
   glow.style.transform = 'translate3d(' + (Math.sin(cur * .9) * 190).toFixed(1) + 'px,0,0)';
 }
@@ -4850,13 +4624,14 @@ function tick(ts){
   raf = 0;
   var dt = Math.min(.05, (ts - last) / 1000 || .016);
   last = ts;
-  cur += (target - cur) * (1 - Math.exp(-dt * (dragging ? 40 : 7.5)));
+  if(dragging){ cur += (target - cur) * (1 - Math.exp(-dt * 38)); vcur = 0; }
+  else { vcur += ((target - cur) * 85 - vcur * 18.5) * dt; cur += vcur * dt; }
   var kt = 1 - Math.exp(-dt * 9);
   tiltX += (tgtX - tiltX) * kt;
   tiltY += (tgtY - tiltY) * kt;
-  var settled = Math.abs(target - cur) < .0004 &&
+  var settled = Math.abs(target - cur) < .0004 && Math.abs(vcur) < .004 &&
                 Math.abs(tgtX - tiltX) < .003 && Math.abs(tgtY - tiltY) < .003;
-  if(settled){ cur = target; tiltX = tgtX; tiltY = tgtY; }
+  if(settled){ cur = target; vcur = 0; tiltX = tgtX; tiltY = tgtY; }
   layout();
   if(!settled) raf = requestAnimationFrame(tick);
 }
@@ -4922,17 +4697,34 @@ function onUp(){
   stage.classList.remove('drag');
   var proj = cur - vel * 240 / spacing();
   proj = clamp(proj, cur - 2, cur + 2);
+  vcur = clamp(-vel * 1000 / spacing(), -7, 7);
   go(Math.round(proj));
   pause();
 }
 
-/* clicking a side card brings it to the centre */
+/* each card gets a "details" button that opens the project dialog */
 cards.forEach(function(c, i){
-  c.addEventListener('click', function(){
+  var a = document.createElement('button');
+  a.type = 'button';
+  a.className = 'pj-more';
+  a.draggable = false;
+  a.innerHTML = 'View details <span aria-hidden="true">&rarr;</span>';
+  a.addEventListener('click', function(e){
+    if(moved){ moved = false; return; }
+    if(window.openProject) window.openProject(i);
+  });
+  c.appendChild(a);
+});
+
+/* clicking a side card brings it to the centre; clicking the centre card opens it */
+cards.forEach(function(c, i){
+  c.addEventListener('click', function(e){
+    if(e.target.closest && e.target.closest('.pj-more')) return;
     if(moved){ moved = false; return; }
     var o = i - Math.round(cur);
     o -= N * Math.round(o / N);
     if(Math.abs(o) >= 1) go(Math.round(cur) + o);
+    else if(window.openProject) window.openProject(i);
   });
 });
 
@@ -4974,465 +4766,638 @@ pause();
 })();
 </script>
 <script>
-/* PRACTICE ARENA */
+/* AI ASSISTANT */
 (function(){
-var root = document.getElementById('ar');
-if(!root) return;
-var $ = function(id){ return document.getElementById(id); };
+/* ===== EDIT YOUR DETAILS HERE ===== */
+/* The phone number is stored encoded (not as plain text in the source) and only decoded when it is shown.
+   This stops simple scrapers; it cannot hide a number from someone who runs the page. Only a server can do that. */
+var KB={years:'',projects:'',long:6,
+  get phone(){return atob('Kzg4MDE1NzIxMDY4MzE=')},
+  get phoneShow(){return this.phone.replace(/^(\+880)(\d{4})(\d+)$/,'$1 $2-$3')}};
+/* years / projects: leave empty unless you want the assistant to state them. The page itself says "Growing" and shows 5 featured projects. */
+/* long = how many visitor messages count as a "long chat" before the phone number can be shared */
 
-var PROBLEMS = [
- { title:'Add 2 Integers', level:'EASY',
-   desc:'Write a program to add two integer numbers.',
-   inFmt:'First line contains a single integer m. Second line contains a single integer n.',
-   outFmt:'Print the sum of both the integers m and n.',
-   starter:'m=int(input())\nn=int(input())\nsum = m+n\nprint(sum)',
-   samples:[['5\n10','15'],['-3\n8','5']],
-   tests:[['0\n0','0'],['100\n250','350'],['-20\n-30','-50'],['999\n1','1000']] },
- { title:'Area of Rectangle', level:'EASY',
-   desc:'Write a program to find the area of a rectangle when its length and breadth are given.',
-   inFmt:'First line contains the length l. Second line contains the breadth b.',
-   outFmt:'Print the area of the rectangle.',
-   starter:'l=int(input())\nb=int(input())\n# print the area of the rectangle\n',
-   samples:[['4\n5','20'],['7\n3','21']],
-   tests:[['1\n1','1'],['12\n12','144'],['0\n9','0'],['25\n40','1000']] },
- { title:'Remainder', level:'EASY',
-   desc:'Write a program that prints the remainder when m is divided by n.',
-   inFmt:'First line contains the integer m. Second line contains the integer n (n > 0).',
-   outFmt:'Print the remainder of m divided by n.',
-   starter:'m=int(input())\nn=int(input())\n# print the remainder\n',
-   samples:[['17\n5','2'],['20\n4','0']],
-   tests:[['3\n7','3'],['100\n9','1'],['1\n1','0'],['50\n13','11']] }
+var DEF=['What do you build?','Show me his projects','Which technologies?','How does a project work?','Is he available?','Recommend me a movie','What is the capital of Bangladesh?'];
+var CT={label:'Open contact form',href:'#contact'};
+function L(s){return s.join('\n')}
+
+
+/* ===== FACTS READ FROM THE PAGE (single source of truth) ===== */
+var FB_SK={groups:[['Frontend',['HTML5','CSS3','JavaScript','Responsive UI']],['Backend',['PHP','Laravel','MySQL','REST APIs']],['Workflow',['Git','GitHub','Postman','PSR standards']]],familiar:['React','Tailwind CSS','Node.js','Bootstrap','WordPress']};
+var FB_PR=[
+{t:'Business Management System',sh:'Dashboard with roles, reports and invoicing.',d:'One dashboard where a business runs its daily operations, with the right access for every team member.',s:['Laravel','MySQL','JavaScript']},
+{t:'E-commerce Platform',sh:'Storefront with cart, checkout and an admin panel.',d:'A storefront customers can browse and buy from, with an admin panel to manage the shop.',s:['PHP','JavaScript','MySQL']},
+{t:'Company Website',sh:'Fast, responsive and SEO-ready business website.',d:'A fast, responsive business website that is easy to find on search engines.',s:['HTML','CSS','JavaScript']},
+{t:'Learning Portal',sh:'Courses, quizzes and progress tracking for students.',d:'An online place for students to take courses, practise with quizzes and see their progress.',s:['Laravel','JavaScript','MySQL']},
+{t:'Inventory & POS',sh:'Stock, sales and printable receipts for small shops.',d:'A simple system for small shops to track stock, record sales and print receipts.',s:['PHP','MySQL','JavaScript']}
+];
+function projects(){var P=window.__projects;return P&&P.length?P:FB_PR}
+function pageSkills(){
+  var out={groups:[],familiar:[]};
+  try{
+    document.querySelectorAll('#skills .sk').forEach(function(n){
+      var h=n.querySelector('h3'),c=[].map.call(n.querySelectorAll('.chips span'),function(x){return x.textContent.trim()});
+      if(!h||!c.length)return;
+      var name=h.textContent.trim();
+      if(/familiar/i.test(name))out.familiar=c;else out.groups.push([name,c]);
+    });
+  }catch(e){}
+  return out.groups.length?out:FB_SK;
+}
+function pageEmail(){
+  try{var a=document.querySelector('a[href^="mailto:"]');if(a)return a.getAttribute('href').replace(/^mailto:/,'').split('?')[0]}catch(e){}
+  return 'debojitkhastagir@gmail.com';
+}
+function andList(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
+function nk(x){x=String(x).toLowerCase().replace(/\s*css$/,'');if(x.length>4)x=x.replace(/\.?js$/,'');return x.replace(/[^a-z0-9#+]/g,'')}
+var TECH={react:'React',vue:'Vue',angular:'Angular',next:'Next.js',node:'Node.js',python:'Python',django:'Django',wordpress:'WordPress',flutter:'Flutter',android:'Android',ios:'iOS',swift:'Swift',java:'Java',typescript:'TypeScript',tailwind:'Tailwind CSS',bootstrap:'Bootstrap',docker:'Docker',aws:'AWS','.net':'.NET',ruby:'Ruby',golang:'Go'};
+var TECHRE=/\b(?:react(?:\.?js)?|vue(?:\.?js)?|angular|next\.?js|node\.?js|python|django|wordpress|flutter|android|ios|swift|java|typescript|tailwind(?: css)?|bootstrap|docker|aws|ruby|golang)\b|\.net\b|\bmobile apps?\b|\bnode\b/i;
+function techAnswer(t){
+  var m=String(t).toLowerCase().match(TECHRE);if(!m)return null;
+  var sk=pageSkills(),core=[];
+  sk.groups.slice(0,2).forEach(function(g){core=core.concat(g[1])});
+  var coreTxt=andList(core);
+  if(/^mobile/.test(m[0]))return 'Mobile apps aren’t listed on Debojit’s profile. His focus is web: '+coreTxt+'. If you need an app, ask him directly whether it fits.';
+  var k=nk(m[0]==='node'?'node':m[0]),name=TECH[k]||m[0];
+  var fam=sk.familiar.map(nk),all=[];sk.groups.forEach(function(g){all=all.concat(g[1].map(nk))});
+  if(all.indexOf(k)>-1)return 'Yes, '+name+' is part of Debojit’s toolkit. His core stack is '+coreTxt+'.';
+  if(fam.indexOf(k)>-1)return 'Yes, '+name+' is on the “Also familiar with” list on Debojit’s profile, so he has worked with it. His core, day-to-day stack is '+coreTxt+'. If '+name+' is central to your project, ask him how deep his experience goes.';
+  return name+' isn’t listed on Debojit’s profile, so I can’t promise he covers it. His core stack is '+coreTxt+'. Ask him directly whether it fits your project.';
+}
+
+var I=[
+{id:'private',w:5,re:/address|salary|income|how much (does|do) (he|debojit) (earn|make)|password|family|\bwife\b|married|religio|\bnid\b|passport|bank account|how old is|\bhis age\b|birth ?date|date of birth|parents|\bfather\b|\bmother\b|\bsiblings?\b/,
+ s:'That’s personal, so I keep it private. I only share the public information on this portfolio. I’m happy to tell you about his work, skills or how to start a project instead.',next:['Show me his projects','Which technologies?','Is he available?']},
+{id:'howru',w:5,re:/how (are|r) (you|u)|how.?s it going|how do you do|how.?s (your|ur) day|what.?s up\b|wassup|how have you been|you good\b|you okay/,
+ s:['I’m doing great, thanks for asking! How are you?','All good on my side! Fully charged and ready to chat. How about you?','Doing well, thank you! No bugs today. What’s on your mind?','I’m great! Every question makes my day a bit better. How are you doing?'],next:['Tell me a joke','Recommend me a movie','Show me his projects']},
+{id:'whoami',w:5,re:/who are you|who r u|what are you\b|(what.?s|what is|tell me) (your|ur) name|your name|introduce yourself|about yourself|are you debojit/,
+ s:['I’m Debojit’s AI assistant! I live on this portfolio and I can tell you about his work, chat with you, and even recommend movies, books, music and more.','I am Debojit’s AI assistant, a friendly chatbot here to answer your questions about his work, or just have a nice chat.'],next:['What can you do?','Show me his projects','Tell me a joke']},
+{id:'caps',w:4,re:/what can you (do|help)|how can you help|your (features|abilities)|^\s*help\s*$|what (do|can) you know|what.?s your (job|purpose)/,
+ s:L(['Here’s what I can do:','• Tell you about Debojit’s **skills, projects and process**','• Answer **general knowledge** questions, like capitals, science and history','• Do quick **math**, like 25% of 200','• Chat about **small talk**, jokes and fun facts','• Give **recommendations**: movies, books, music, games, food, tools and things to learn','• Help you get in touch with Debojit','What would you like to try?']),next:['Show me his projects','Tell me a joke','Recommend me a book']},
+{id:'hobby',w:5,re:/hobb(y|ies)|free time|for fun|what do (you|u) (like|love|enjoy)|what (are you|r u) into|do you (like|love|enjoy) |you like to do|your interests?/,
+ s:['I’m an AI, so I don’t have real hobbies, but if I did, I’d spend my free time spotting tiny bugs, tidying up code and reading about new web tech.','My favorite pastime is answering questions about Debojit’s work, and honestly, a good tech joke too. I’m an AI, so that’s as close to a hobby as I get!','If I could pick a hobby, it would be exploring clean code, watching sunsets and sipping an imaginary cup of tea. Since I’m an AI, I’ll stick to chatting with you!','I like helping people find what they need, learning about new frameworks and sharing fun facts. That’s my kind of weekend!'],next:['Tell me a fun fact','Recommend me a movie','Show me his projects']},
+{id:'fav',w:5,re:/(your|ur) (fav|favou?rite)|favou?rite (colou?r|food|movie|song|game|language|animal|sport|number)|what.?s your (fav|favou?rite)/,
+ s:['As an AI I don’t have true favorites, but if I had to pick: the color orange, because it matches this portfolio, and PHP and JavaScript, since they’re Debojit’s daily tools.','Picking favorites is tough for an AI, but I’d say clean code, a warm cup of chai and a good sunrise sound like a perfect combination.','I’m an AI so I don’t get to taste food or watch films, but I’d vote for biryani and a sci-fi movie if I could!'],next:['Recommend me a movie','Recommend me food','Tell me a joke']},
+{id:'joke',w:5,re:/joke|funny|make me laugh|humou?r|cheer me up/,
+ s:['Why do programmers prefer dark mode? Because light attracts bugs.','There are 10 kinds of people in the world: those who understand binary and those who don’t.','A SQL query walks into a bar, walks up to two tables and asks: “Can I join you?”','Why did the developer go broke? Because he used up all his cache.','How do you comfort a JavaScript bug? You console it.','I would tell you a UDP joke, but you might not get it.','Why was the web developer always calm? He knew how to handle exceptions.'],next:['Another joke','Tell me a fun fact','Show me his projects']},
+{id:'fact',w:5,re:/fun fact|interesting fact|did you know|tell me (something|a fact)|random fact|teach me something/,
+ s:['Fun fact: the very first website went live in 1991, created by Tim Berners-Lee at CERN.','Fun fact: PHP was created in 1994 by Rasmus Lerdorf, and the name originally stood for “Personal Home Page”.','Fun fact: JavaScript’s first version was famously built in about 10 days in 1995 by Brendan Eich at Netscape.','Fun fact: the word “bug” became famous after a real moth was found in a Harvard computer in 1947 and taped into the logbook.','Fun fact: Git was created by Linus Torvalds in 2005, and today it’s the world’s most popular version control system.'],next:['Another fact','Tell me a joke','Which technologies?']},
+{id:'age',w:5,re:/how old are you|your age|how old r u|when were you (born|made|created|built)|your birthday/,
+ s:'I’m a very young assistant! I don’t have a birthday, but I’m freshly loaded every time this page opens.',next:['Who are you?','Tell me a fun fact']},
+{id:'botlive',w:5,re:/where (do|are) you (live|from|stay)|where r u from|where are you\b/,
+ s:'I live right here on Debojit’s portfolio, inside your browser. It’s cozy, and the Wi-Fi is always good!',next:['Who are you?','Is he available?']},
+{id:'botfeel',w:5,re:/do you (sleep|eat|feel|dream|get (tired|bored|lonely))|are you (tired|busy|alive|happy|sad|bored|conscious)|can you (think|feel)/,
+ s:'I’m an AI assistant, so I don’t sleep, eat or get tired, which is handy because I’m available 24/7. I can still be cheerful, though!',next:['Tell me a joke','Show me his projects']},
+{id:'love',w:5,re:/i love you|love you|marry me|date me|be my (friend|girlfriend|boyfriend)|crush on/,
+ s:'That’s sweet, thank you! I’m an AI assistant, so I’ll stay your friendly chat buddy. Is there anything I can help you with?',next:['Tell me a joke','Recommend me a movie','Show me his projects']},
+{id:'time',w:5,re:/what time|current time|what.?s the time|today.?s date|what.?s the date|what day (is|of)/,
+ s:function(){var d=new Date();return 'By your device’s clock, it’s '+d.toLocaleString([], {weekday:'long',year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'})+'.'},next:['Show me his projects','Tell me a joke']},
+{id:'goodnight',w:5,re:/good ?night|\bgn\b|sleep well|nighty/,
+ s:['Good night! Sleep well, and come back anytime.','Sweet dreams! If you’d like to work with Debojit, the contact form is always open.'],next:[]},
+{id:'sorry',w:4,re:/^\s*(sorry|my bad|oops|apologi[sz]e)/,
+ s:'No worries at all! What would you like to know?',next:DEF.slice(0,3)},
+{id:'ack',w:4,re:/^\s*(ok|okay|alright|hmm+|hm+|nope|nah|no|fine|i see|got it|lol|haha+|hehe)\W*$/,
+ s:['Got it! Anything else you’d like to know?','Alright! I’m here if you have more questions.','Cool! Feel free to ask me anything else.'],next:DEF.slice(0,3)},
+{id:'compliment',w:5,re:/you.?re (so |very |really )?(smart|funny|great|awesome|amazing|cool|good|nice|helpful|the best)|you are (so |very |really )?(smart|funny|great|awesome|amazing|cool|good|nice|helpful|the best)|good bot|well done|i like you|love this/,
+ s:['Thank you, that really made my day! Anything else I can help with?','Aww, thanks! I’ll pass the compliment on to Debojit’s code.','That’s kind of you to say! What else would you like to know?'],next:DEF.slice(0,3)},
+{id:'bored',w:5,re:/\bbored\b|nothing to do/,
+ s:'Let’s fix that! I can tell you a joke, share a fun fact, or recommend a movie, a book, some music or a game. What sounds good?',next:['Tell me a joke','Recommend me a movie','Recommend me a game']},
+{id:'motivate',w:5,re:/motivat|inspire me|inspiration|encourage me|i.?m (sad|tired|stressed|lonely|demotivated)|feeling (sad|low|down|tired|stressed)/,
+ s:['Every expert was once a beginner. Keep going, one small step at a time. You’re closer than you think.','Progress beats perfection. Ship the small thing today, and improve it tomorrow.','Even the biggest projects start with a single line of code. Start small, stay curious and don’t give up.','Rest if you need to, but don’t quit. If it feels heavy, talking to a friend or someone you trust can really help.'],next:['Tell me a joke','Recommend me a movie','Show me his projects']},
+{id:'rec_movie',w:5,re:/movies?|films?|web ?series|tv shows?|anime|netflix/,
+ s:['Movie picks: **Interstellar** for big ideas, **The Social Network** for a startup story, and **Inception** if you like mind-benders.','Try **The Pursuit of Happyness** for inspiration, **Whiplash** for pure determination, or **Spirited Away** for something magical.','For a techy night: **The Matrix**, **The Imitation Game** or the series **Silicon Valley**. Want something lighter? **3 Idiots** is a feel-good classic.','If you like animation, **WALL-E** and **Spider-Man: Into the Spider-Verse** are both beautiful. For a thriller series, try **Mr. Robot**.'],next:['Another movie','Recommend me a book','Recommend me music']},
+{id:'rec_book',w:5,re:/\bbooks?\b|novels?|what should i read|reading list/,
+ s:['For developers: **Clean Code** and **The Pragmatic Programmer** are classics. For JavaScript, try **Eloquent JavaScript**.','For habits and focus: **Atomic Habits** and **Deep Work** are both great reads.','If you’re into design thinking, **Don’t Make Me Think** is short and brilliant. For fiction, try **The Hitchhiker’s Guide to the Galaxy**.','Want something inspiring? **The Alchemist** is a quick, thoughtful read, and **Zero to One** is great for startup ideas.'],next:['Another book','Recommend me a movie','How do I learn coding?']},
+{id:'rec_music',w:5,re:/\bsongs?\b|music|playlist|albums?|artists?|lo-?fi|bands?\b/,
+ s:['For coding focus, try **lo-fi beats**, **synthwave** or instrumental soundtracks, like Hans Zimmer’s film scores.','Bangla band music is a great pick too: try **Artcell**, **Warfaze** or **Shironamhin**. For calm focus, classical piano works nicely.','Feeling energetic? Try an upbeat pop or rock playlist. Need to concentrate? Go with ambient or lo-fi with no lyrics.'],next:['Another music idea','Recommend me a movie','Recommend me a game']},
+{id:'rec_game',w:5,re:/\bgames?\b|gaming|play something/,
+ s:['Chill pick: **Stardew Valley**. For puzzles, **Portal 2**. For a beautiful challenge, **Celeste**. And chess is always a great brain workout.','If you like coding puzzles, try **TIS-100** or **Human Resource Machine**. For fun with friends, **Minecraft** is a classic.','For quick mobile fun: **Chess.com**, **2048** or **Monument Valley**. Short sessions, big smiles.'],next:['Another game','Recommend me a movie','Tell me a joke']},
+{id:'rec_food',w:5,re:/\bfood\b|\beat\b|restaurant|snacks?|dishes?|biryani|dinner|lunch|breakfast|\bchai\b|coffee|hungry/,
+ s:['Hungry? Go for a hot plate of **kacchi biryani**, or a comforting **khichuri** if it’s rainy outside.','For an evening snack: **fuchka**, **jhalmuri** or a crispy **singara** with a cup of tea. Perfect.','For a long coding session, try fruit, nuts and plenty of water. Add a cup of **chai** or coffee for focus.','Feeling fancy? **Pizza**, **ramen** or **grilled chicken with rice** are all solid picks.'],next:['Another food idea','Recommend me music','Tell me a joke']},
+{id:'rec_learn',w:5,re:/how (do|can|should) i (learn|start|begin) (coding|programming|web|to code|web development)|learn (to )?(code|coding|programming|web)|roadmap|course|tutorial|resources|become a (web )?developer|start coding/,
+ s:L(['Here’s a simple path for web development:','1. **HTML & CSS** to build pages','2. **JavaScript** to make them interactive','3. **Git & GitHub** to save and share your work','4. **PHP & Laravel** with **MySQL** for the backend','5. **Build real projects** as you learn','Good free resources: **MDN Web Docs**, **freeCodeCamp**, **The Odin Project**, **javascript.info** and **CS50**.']),next:['Which technologies?','Recommend me a book','Show me his projects']},
+{id:'rec_tool',w:5,re:/\beditor\b|\bide\b|extensions?|vs ?code|laptop|keyboard|gadgets?|dev setup|best tools?/,
+ s:['My picks for web development: **VS Code** as the editor, **Git** for version control, **Postman** for APIs and **Chrome DevTools** for debugging.','For a developer laptop, aim for **16 GB RAM**, an **SSD** and a comfortable keyboard. A second monitor helps a lot too.','Handy tools: **Figma** for design, **TablePlus** for databases, and **GitHub** to keep your code safe.'],next:['How do I learn coding?','Which technologies?','Recommend me a book']},
+{id:'rec_lang',w:5,re:/(best|first|which|what) (programming )?language (should|to)|language to learn|which language is best/,
+ s:'For web development, start with **JavaScript**, since it runs everywhere. For the backend, **PHP with Laravel** is a solid, practical choice, and it’s what Debojit works with daily. **Python** is also great for automation and data.',next:['How do I learn coding?','Which technologies?']},
+{id:'rec_gen',w:2,re:/recommend|suggest(ion)?s?|what should i (watch|read|play|eat|learn|try|listen)/,
+ s:'Happy to help! I can recommend **movies, books, music, games, food, tools** or **things to learn**. What are you in the mood for?',next:['Recommend me a movie','Recommend me a book','Recommend me music','Recommend me food']},
+{id:'greet',w:4,re:/^\s*(hi+|hello+|hey+|hola|salam|assalamu\S*|good (morning|afternoon|evening)|yo)\b/,
+ s:'Hi! I’m Debojit’s assistant. I can tell you about his skills, projects, how he works and how to start a project. What would you like to know?',next:DEF.slice(0,3)},
+{id:'about',w:2,re:/who (are|is)|about (you|debojit|him)|introduce|tell me about|yourself|himself/,
+ s:'Debojit Khastagir is a web developer who works across the frontend, backend and full stack. He turns rough ideas into fast, polished products using PHP, JavaScript, Laravel and Git, and he cares about clear code, simple interfaces and honest communication, so you always know where your project stands.',next:['Which technologies?','Show me his projects','Is he available?']},
+{id:'skills',w:1,re:/skill|tech|stack|framework|tool|laravel|php|javascript|\bjs\b|html|css|mysql|\bgit\b|github|database|programming|languages?\b/,
+ s:function(){var sk=pageSkills(),o=['Here’s Debojit’s main toolkit:'];sk.groups.forEach(function(g){o.push('• **'+g[0]+':** '+g[1].join(', '))});if(sk.familiar.length)o.push('Also familiar with: '+andList(sk.familiar)+'.');o.push('Tell me what you’re building and I’ll say how it fits.');return L(o)},next:['Frontend work','Backend work','Show me his projects']},
+{id:'frontend',w:2,re:/front.?end|\bui\b|interface|responsive|animation|user experience|\bux\b/,
+ s:'On the frontend, Debojit builds fast, responsive interfaces with HTML, CSS and JavaScript: layouts that adapt from phones to wide desktops, with polished details like animations and SEO-ready markup.',next:['Backend work','Show me his projects','How does a project work?']},
+{id:'backend',w:2,re:/back.?end|server|\bapis?\b|rest\b|auth|login|dashboard|admin panel|roles?\b/,
+ s:'On the backend, Debojit uses PHP and Laravel with MySQL to build secure logic, REST APIs, logins and roles, dashboards and well-designed databases.',next:['Frontend work','Show me his projects','How long does it take?']},
+{id:'fullstack',w:3,re:/full.?stack|end.?to.?end|whole (app|project|product)|complete (app|product|system)/,
+ s:'As a full stack developer, Debojit can take a project from idea to launch: planning, the interface, the server and database, and deployment. You work with one person from start to finish.',next:['How does a project work?','How long does it take?','Is he available?']},
+{id:'projects',w:1,re:/project|portfolio|examples?|case stud|samples?|what (have|has) (you|he) (built|made|done)|previous work|past work|\bworks?\b/,
+ s:function(t){var P=projects(),o=[/how many/i.test(t)?'This portfolio features '+P.length+' projects:':'Some examples of Debojit’s work:'];P.forEach(function(p){o.push('• **'+p.t+':** '+String(p.sh||p.d||'').replace(/\.$/,''))});o.push('Ask me about any of them, or tap a card in the Work section for the full details.');return L(o)},act:[{label:'See the projects',href:'#work'}],next:['Tell me about the e-commerce platform','Tell me about the learning portal','Which technologies?']},
+{id:'p_bms',w:4,re:/business management|management system|invoic|reports?\b/,
+ s:function(){var p=projects()[0];return p?'**'+p.t+':** '+p.d+(p.s&&p.s.length?' Built with '+andList(p.s)+'.':''):'Please see the Work section for this project.'},next:['Show me his projects','How long does it take?']},
+{id:'p_shop',w:4,re:/e-?commerce|online (shop|store)|\bshop\b|\bstore\b|cart|checkout/,
+ s:function(){var p=projects()[1];return p?'**'+p.t+':** '+p.d+(p.s&&p.s.length?' Built with '+andList(p.s)+'.':''):'Please see the Work section for this project.'},next:['Show me his projects','How long does it take?']},
+{id:'p_site',w:4,re:/company website|business website|corporate|landing page|\bseo\b|portfolio site/,
+ s:function(){var p=projects()[2];return p?'**'+p.t+':** '+p.d+(p.s&&p.s.length?' Built with '+andList(p.s)+'.':''):'Please see the Work section for this project.'},next:['Show me his projects','What do you build?']},
+{id:'p_learn',w:4,re:/learning portal|quiz|courses?\b|students?|e-?learning|\blms\b/,
+ s:function(){var p=projects()[3];return p?'**'+p.t+':** '+p.d+(p.s&&p.s.length?' Built with '+andList(p.s)+'.':''):'Please see the Work section for this project.'},next:['Show me his projects','What do you build?']},
+{id:'p_pos',w:4,re:/inventory|\bpos\b|point of sale|receipt|stock|small shops?/,
+ s:function(){var p=projects()[4];return p?'**'+p.t+':** '+p.d+(p.s&&p.s.length?' Built with '+andList(p.s)+'.':''):'Please see the Work section for this project.'},next:['Show me his projects','What do you build?']},
+{id:'services',w:2,re:/service|offer|what (do|can) (you|he) (build|do|make|create)|what do you build|build for|help (me )?with|\bbuild\b/,
+ s:L(['Debojit can help with:','• **Websites & UI:** fast, responsive, SEO-ready sites','• **Web applications:** full apps with logins, dashboards and databases','• **APIs & backend systems:** database design, secure REST APIs and integrations','• **Existing sites:** fixing, speeding up or adding features','Tell me what you have in mind.']),next:['How does a project work?','How long does it take?','Show me his projects']},
+{id:'process',w:2,re:/process|workflow|how (do|does|will|would) (it|we|you|a project|the project)|steps?\b|start|begin|get started|approach|work together/,
+ s:L(['A project usually goes in four steps:','1. **Discover:** we talk goals, users and scope','2. **Design:** Debojit plans structure, screens and data','3. **Build:** clean, tested code with regular updates','4. **Launch:** deployment, monitoring and improvements afterwards','To start, send a short message about your idea.']),act:[CT],next:['How long does it take?','What about pricing?','Is he available?']},
+{id:'timeline',w:3,re:/how long|timeline|deadline|duration|\bweeks?\b|\bdays?\b|turnaround|deliver|how (fast|quick)|when.*(ready|done|finish)/,
+ s:'It depends on the scope. As a rough guide, a website takes about 1–2 weeks and a full web application 3–6 weeks. Debojit gives you a realistic plan up front and regular progress updates.',next:['What about pricing?','How does a project work?','Is he available?']},
+{id:'pricing',w:3,re:/price|pricing|cost|charge|rates?\b|budget|\bfees?\b|how much|quote|expensive|cheap|afford|payment/,
+ s:'Pricing depends on the scope: the features, pages and timeline. There isn’t a fixed price list, so the best way is to describe your idea and Debojit will reply with a clear plan and a quote.',act:[CT],next:['How long does it take?','How does a project work?']},
+{id:'experience',w:3,re:/experience|years|senior|background|expert|how (good|skilled)|qualified/,
+ s:function(){var x='Debojit is a growing developer who keeps learning new tools and better ways to build. This portfolio features '+projects().length+' projects, from websites to dashboards and business systems.';if(KB.years)x+=' He has '+KB.years+' of experience.';if(KB.projects)x+=' In total he has built '+KB.projects+' projects.';return x+' For details about his background, ask him directly.'},act:[CT],next:['Show me his projects','Which technologies?']},
+{id:'availability',w:3,re:/available|availability|free (to|for)|open to|hire|hiring|take on|new project|freelance|full.?time|\bjob\b|vacanc|work with (you|him)/,
+ s:'Yes, Debojit is open to new projects. Tell me a little about yours, or use the contact form and he’ll get back to you.',act:[CT],next:['How does a project work?','What about pricing?']},
+{id:'location',w:3,re:/where.*(based|live|located|from)|location|city|country|time ?zone|remote|on.?site|office/,
+ s:'Debojit’s location isn’t listed on the portfolio, but he works flexibly, remote or on-site, with quick replies and easy check-ins. If location matters for your project, just ask him directly.',act:[CT],next:['Is he available?','How does a project work?']},
+{id:'support',w:3,re:/support|maintenance|after (the )?launch|post.?launch|bug|\bfix\b|maintain|updates?\b/,
+ s:'Yes. After launch, Debojit helps with bug fixes, small changes and new features, so your product keeps improving.',next:['How does a project work?','What about pricing?']},
+{id:'existing',w:3,re:/existing|already (have|built|got)|redesign|improve|speed up|optimi[sz]e|revamp|legacy|my (old )?(site|website|app)/,
+ s:'Yes, Debojit can clean up, speed up or add features to a site that’s already live. Describe what you have and what you’d like to improve.',act:[CT],next:['What do you build?','How long does it take?']},
+{id:'team',w:3,re:/team|alone|solo|collaborat|agency|git workflow|pull request/,
+ s:'Both. Debojit can own a project end to end, or join your team and work with Git workflows.',next:['Which technologies?','Is he available?']},
+{id:'lang',w:4,re:/bangla|bengali|english|speak|spoken|which language (do|does)/,
+ s:'Debojit communicates in Bangla and English.',next:['How does a project work?','Is he available?']},
+{id:'education',w:3,re:/educat|degree|school|universit|college|studied|certificate|qualification/,
+ s:'Debojit’s education details aren’t listed on the portfolio yet. For that, please ask him directly through the contact form.',act:[CT],next:['Which technologies?','Show me his projects']},
+{id:'unlisted',w:4,re:/\breact|\bvue\b|angular|next\.?js|node\.?js|\bnode\b|python|django|wordpress|flutter|android|\bios\b|swift|\bjava\b|typescript|tailwind|bootstrap|docker|\baws\b|\.net|ruby|golang|\bmobile apps?\b/,
+ s:function(t){return techAnswer(t)||'I can’t tell if that is part of Debojit’s toolkit. Ask him directly whether it fits your project.'},act:[CT],next:['Which technologies?','Show me his projects']},
+{id:'bot',w:4,re:/are you (a )?(bot|ai|human|real|robot|person)|who (made|built|created) you|chat ?gpt|claude|how do you work|you a (bot|robot)/,
+ s:'I’m an automated assistant built into this portfolio. I answer from the information about Debojit’s work on this site, plus general knowledge. I’m not a person, and I only see what you type here.',next:DEF.slice(0,3)},
+{id:'thanks',w:4,re:/thank|thx|awesome|great|cool|nice|perfect|good job|helpful/,
+ s:'You’re welcome! Anything else you’d like to know about Debojit’s work?',next:DEF.slice(0,3)},
+{id:'bye',w:4,re:/\bbye\b|goodbye|see you|that.?s all|nothing else|no more|i.?m done/,
+ s:'Thanks for stopping by! If you’d like to work with Debojit, the contact section is just above.',act:[CT],next:[]},
+{id:'off',w:3,re:/weather|football|cricket|president|politic|bitcoin|translate|homework|horoscope/,
+ s:'That’s a bit outside what I know, so I’ll stay on topic. I’m best at Debojit’s work, friendly chat and recommendations. Try asking about those!',next:DEF.slice(0,3)}
 ];
 
-var st = {
-  i:0, busy:false, left:'desc', tab:'sample', sel:0,
-  codes: PROBLEMS.map(function(p){ return p.starter; }),
-  subs: PROBLEMS.map(function(){ return []; }),
-  res: PROBLEMS.map(function(){ return null; }),
-  tstat: PROBLEMS.map(function(){ return {}; })
-};
-var timers = [];
+var CONTACT=/(phone|mobile (number|no\b|phone|contact)|(his|your) mobile\b|contact|whats ?app)\b|\bcall (him|you|debojit|me)|\bnumber\b(?! of)|get in touch|reach (him|out)|(talk|speak) (to|with)|connect me|meet (him|you)/i;
+var BAD=/\b(f+u+c+k+\w*|fck|fuk|sh[i1]+t\w*|bitch\w*|bastard|asshole|dickhead|crap|slut|whore|moron|idiot|stupid|dumb(ass)?|retard(ed)?|useless|loser|shut ?up|screw you|go to hell|stfu|harami|bokachoda|chudir|kuttar)\b/i;
+var AGAIN=/\b(another|again|next one|one more|different one|something else)\b/i;
 
-function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-function allTests(p){ return p.samples.concat(p.tests); }
-function oneLine(s){ return s.split('\n').join(', '); }
+/* ===== GENERAL KNOWLEDGE ===== */
+var CAPS={};
+('afghanistan=Kabul;albania=Tirana;algeria=Algiers;andorra=Andorra la Vella;angola=Luanda;argentina=Buenos Aires;armenia=Yerevan;australia=Canberra;austria=Vienna;azerbaijan=Baku;bahamas=Nassau;bahrain=Manama;bangladesh=Dhaka;barbados=Bridgetown;belarus=Minsk;belgium=Brussels;benin=Porto-Novo;bhutan=Thimphu;bolivia=Sucre (constitutional capital; the government sits in La Paz);bosnia and herzegovina=Sarajevo;botswana=Gaborone;brazil=Brasília;brunei=Bandar Seri Begawan;bulgaria=Sofia;burkina faso=Ouagadougou;burundi=Gitega;cambodia=Phnom Penh;cameroon=Yaoundé;canada=Ottawa;cape verde=Praia;central african republic=Bangui;chad=N’Djamena;chile=Santiago;china=Beijing;colombia=Bogotá;comoros=Moroni;congo=Brazzaville;democratic republic of the congo=Kinshasa;costa rica=San José;croatia=Zagreb;cuba=Havana;cyprus=Nicosia;czechia=Prague;denmark=Copenhagen;djibouti=Djibouti;dominican republic=Santo Domingo;ecuador=Quito;egypt=Cairo;el salvador=San Salvador;equatorial guinea=Malabo;eritrea=Asmara;estonia=Tallinn;eswatini=Mbabane (administrative; Lobamba is the legislative capital);ethiopia=Addis Ababa;fiji=Suva;finland=Helsinki;france=Paris;gabon=Libreville;gambia=Banjul;georgia=Tbilisi;germany=Berlin;ghana=Accra;greece=Athens;guatemala=Guatemala City;guinea=Conakry;guinea-bissau=Bissau;guyana=Georgetown;haiti=Port-au-Prince;honduras=Tegucigalpa;hungary=Budapest;iceland=Reykjavik;india=New Delhi;indonesia=Jakarta;iran=Tehran;iraq=Baghdad;ireland=Dublin;israel=Jerusalem (its status is disputed internationally);italy=Rome;ivory coast=Yamoussoukro (Abidjan is the economic center);jamaica=Kingston;japan=Tokyo;jordan=Amman;kazakhstan=Astana;kenya=Nairobi;kosovo=Pristina;kuwait=Kuwait City;kyrgyzstan=Bishkek;laos=Vientiane;latvia=Riga;lebanon=Beirut;lesotho=Maseru;liberia=Monrovia;libya=Tripoli;liechtenstein=Vaduz;lithuania=Vilnius;luxembourg=Luxembourg City;madagascar=Antananarivo;malawi=Lilongwe;malaysia=Kuala Lumpur (Putrajaya is the administrative capital);maldives=Malé;mali=Bamako;malta=Valletta;mauritania=Nouakchott;mauritius=Port Louis;mexico=Mexico City;moldova=Chișinău;monaco=Monaco;mongolia=Ulaanbaatar;montenegro=Podgorica;morocco=Rabat;mozambique=Maputo;myanmar=Naypyidaw;namibia=Windhoek;nepal=Kathmandu;netherlands=Amsterdam (the government sits in The Hague);new zealand=Wellington;nicaragua=Managua;niger=Niamey;nigeria=Abuja;north korea=Pyongyang;north macedonia=Skopje;norway=Oslo;oman=Muscat;pakistan=Islamabad;palestine=Ramallah (administrative center; Palestine claims East Jerusalem);panama=Panama City;papua new guinea=Port Moresby;paraguay=Asunción;peru=Lima;philippines=Manila;poland=Warsaw;portugal=Lisbon;qatar=Doha;romania=Bucharest;russia=Moscow;rwanda=Kigali;samoa=Apia;san marino=San Marino;saudi arabia=Riyadh;senegal=Dakar;serbia=Belgrade;seychelles=Victoria;sierra leone=Freetown;singapore=Singapore;slovakia=Bratislava;slovenia=Ljubljana;somalia=Mogadishu;south africa=Pretoria (executive), Cape Town (legislative) and Bloemfontein (judicial);south korea=Seoul;south sudan=Juba;spain=Madrid;sri lanka=Sri Jayawardenepura Kotte (Colombo is the commercial capital);sudan=Khartoum;suriname=Paramaribo;sweden=Stockholm;switzerland=Bern;syria=Damascus;taiwan=Taipei;tajikistan=Dushanbe;tanzania=Dodoma;thailand=Bangkok;timor-leste=Dili;togo=Lomé;tonga=Nukuʻalofa;trinidad and tobago=Port of Spain;tunisia=Tunis;turkey=Ankara;turkmenistan=Ashgabat;uganda=Kampala;ukraine=Kyiv;united arab emirates=Abu Dhabi;united kingdom=London;united states=Washington, D.C.;uruguay=Montevideo;uzbekistan=Tashkent;vatican city=Vatican City;venezuela=Caracas;vietnam=Hanoi;yemen=Sana’a;zambia=Lusaka;zimbabwe=Harare').split(';').forEach(function(p){var i=p.indexOf('=');CAPS[p.slice(0,i)]=p.slice(i+1)});
+var ALIAS={'usa':'united states','us':'united states','u.s.':'united states','u.s.a':'united states','america':'united states','united states of america':'united states','uk':'united kingdom','britain':'united kingdom','great britain':'united kingdom','england':'united kingdom','uae':'united arab emirates','korea':'south korea','czech republic':'czechia','burma':'myanmar','holland':'netherlands','bangla':'bangladesh','turkiye':'turkey','east timor':'timor-leste','cote d’ivoire':'ivory coast','dr congo':'democratic republic of the congo','drc':'democratic republic of the congo','swaziland':'eswatini','vatican':'vatican city','bosnia':'bosnia and herzegovina','republic of the congo':'congo'};
+var CUR={'bangladesh':'Taka (BDT)','india':'Indian rupee (INR)','pakistan':'Pakistani rupee (PKR)','nepal':'Nepalese rupee (NPR)','sri lanka':'Sri Lankan rupee (LKR)','bhutan':'Ngultrum (BTN)','maldives':'Rufiyaa (MVR)','united states':'US dollar (USD)','united kingdom':'Pound sterling (GBP)','japan':'Yen (JPY)','china':'Renminbi, or yuan (CNY)','south korea':'South Korean won (KRW)','saudi arabia':'Saudi riyal (SAR)','united arab emirates':'UAE dirham (AED)','qatar':'Qatari riyal (QAR)','kuwait':'Kuwaiti dinar (KWD)','malaysia':'Ringgit (MYR)','singapore':'Singapore dollar (SGD)','thailand':'Baht (THB)','indonesia':'Rupiah (IDR)','vietnam':'Dong (VND)','philippines':'Philippine peso (PHP)','myanmar':'Kyat (MMK)','afghanistan':'Afghani (AFN)','russia':'Russian ruble (RUB)','turkey':'Turkish lira (TRY)','canada':'Canadian dollar (CAD)','australia':'Australian dollar (AUD)','new zealand':'New Zealand dollar (NZD)','switzerland':'Swiss franc (CHF)','brazil':'Real (BRL)','mexico':'Mexican peso (MXN)','south africa':'Rand (ZAR)','egypt':'Egyptian pound (EGP)','nigeria':'Naira (NGN)','kenya':'Kenyan shilling (KES)'};
+['france','germany','italy','spain','portugal','ireland','belgium','netherlands','austria','finland','greece','luxembourg','estonia','latvia','lithuania','slovakia','slovenia','croatia','malta','cyprus'].forEach(function(c){CUR[c]='Euro (EUR)'});
+function titleCase(s){return s.replace(/\b([a-z])([a-z’'.\-]*)/g,function(m,a,b){return /^(of|the|and)$/.test(m)?m:a.toUpperCase()+b})}
+function normC(s){s=s.trim().replace(/^the\s+/,'').replace(/[?!.\s]+$/,'');return ALIAS[s]||s}
+function mathAns(l){
+  var m=l.replace(/[?=]/g,'').trim();
+  var p=m.match(/(\d+(?:\.\d+)?)\s*(?:%|percent)\s*of\s*(\d+(?:\.\d+)?)/);
+  if(p)return 'That equals **'+fmtN(parseFloat(p[1])*parseFloat(p[2])/100)+'**.';
+  var sq=m.match(/square root of (\d+(?:\.\d+)?)/);
+  if(sq)return 'The square root of '+sq[1]+' is **'+fmtN(Math.sqrt(parseFloat(sq[1])))+'**.';
+  var e=m.replace(/^(what(?:'s| is)|what’s|calculate|calc|solve|compute|how much is|whats|find)\s+/,'')
+    .replace(/(\d)\s*x\s*(\d)/g,'$1*$2').replace(/×/g,'*').replace(/÷/g,'/').replace(/\^/g,'**')
+    .replace(/\bplus\b/g,'+').replace(/\bminus\b/g,'-').replace(/\b(times|multiplied by)\b/g,'*').replace(/\bdivided by\b/g,'/').replace(/\bto the power of\b/g,'**');
+  if(e.length>60||!/^[\d\s+\-*\/().]+$/.test(e)||!/\d\s*(\*\*|[+\-*\/])\s*[\d(]/.test(e)||/^\d{4}-\d{1,2}-\d{1,2}$/.test(e.trim()))return null;
+  try{
+    var v=Function('"use strict";return ('+e+')')();
+    if(typeof v!=='number'||isNaN(v))return null;
+    if(!isFinite(v))return 'Division by zero is undefined, so I can’t calculate that one!';
+    return e.trim()+' = **'+fmtN(v)+'**';
+  }catch(x){return null}
+}
+function fmtN(n){return Number(n.toFixed(8)).toLocaleString('en-US',{maximumFractionDigits:8})}
+var GKT=[
+[/how many planets/,'There are **8 planets** in our solar system: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.'],
+[/(largest|biggest) planet/,'**Jupiter** is the largest planet in our solar system.'],
+[/smallest planet/,'**Mercury** is the smallest planet in our solar system.'],
+[/(closest|nearest) star/,'The **Sun** is the closest star to Earth. Beyond the Sun, the nearest star is Proxima Centauri.'],
+[/most populous country|country with the (largest|highest) population|most people in the world/,'**India** is currently the most populous country in the world.'],
+[/(largest|biggest) country/,'**Russia** is the largest country in the world by area.'],
+[/smallest country/,'**Vatican City** is the smallest country in the world by area.'],
+[/(largest|biggest) ocean/,'The **Pacific Ocean** is the largest ocean.'],
+[/longest river/,'The **Nile** (about 6,650 km) is traditionally considered the longest river, although some measurements give that title to the Amazon.'],
+[/(highest|tallest) (mountain|peak)(?!.*bangladesh)/,'**Mount Everest**, in the Himalayas on the Nepal–China border, is the highest mountain above sea level at about 8,849 m.'],
+[/(largest|biggest) desert/,'**Antarctica** is the largest desert overall, and the **Sahara** is the largest hot desert.'],
+[/tallest building/,'The **Burj Khalifa** in Dubai (about 828 m) is the tallest building as far as I know.'],
+[/how many continents/,'There are **7 continents**: Asia, Africa, North America, South America, Antarctica, Europe and Australia (Oceania).'],
+[/how many oceans/,'There are **5 oceans**: Pacific, Atlantic, Indian, Southern and Arctic.'],
+[/how many days (are )?in (a |one )?year/,'A year has **365 days**, or **366** in a leap year.'],
+[/how many bones/,'An adult human body has **206 bones**.'],
+[/speed of light/,'Light travels at about **299,792 km per second** in a vacuum.'],
+[/(chemical )?formula (of|for) water/,'The chemical formula of water is **H₂O**.'],
+[/hardest (natural )?(substance|material)/,'**Diamond** is the hardest natural material.'],
+[/(largest|biggest) (animal|mammal)/,'The **blue whale** is the largest animal on Earth.'],
+[/fastest (land )?animal/,'The **cheetah** is the fastest land animal, reaching speeds over 100 km/h in short bursts.'],
+[/boiling point of water/,'Water boils at **100°C (212°F)** at sea level.'],
+[/value of pi|what is pi\b/,'Pi (π) is approximately **3.14159**.'],
+[/how many (letters|alphabets) (are )?in (the )?(english )?alphabet/,'The English alphabet has **26 letters**.'],
+[/how many (letters|alphabets) (are )?in (the )?(bangla|bengali)/,'The Bangla alphabet is traditionally counted as **50 letters**: 11 vowels and 39 consonants.'],
+[/who (invented|discovered) (the )?telephone/,'**Alexander Graham Bell** is credited with inventing the telephone, patented in 1876.'],
+[/who (discovered|found) gravity|law of gravity/,'**Isaac Newton** described universal gravitation in 1687.'],
+[/theory of relativity/,'The theory of relativity was developed by **Albert Einstein**.'],
+[/who (invented|discovered) (the )?(light ?bulb|bulb)/,'**Thomas Edison** developed the first practical light bulb (1879), building on the work of many earlier inventors.'],
+[/who (invented|created) (the )?(world wide web|www)|who (invented|created) the web\b/,'**Tim Berners-Lee** invented the World Wide Web in 1989.'],
+[/who (invented|discovered) penicillin/,'**Alexander Fleming** discovered penicillin in 1928.'],
+[/first (man|person) (on|to walk on) (the )?moon|first man on the moon/,'**Neil Armstrong** was the first person to walk on the Moon, on 20 July 1969 (Apollo 11).'],
+[/father of (the )?computers?/,'**Charles Babbage** is often called the father of the computer.'],
+[/first (computer )?programmer/,'**Ada Lovelace** is widely regarded as the first computer programmer.'],
+[/who (created|invented|made|founded) php\b/,'**Rasmus Lerdorf** created PHP in 1994.'],
+[/who (created|invented|made) javascript/,'**Brendan Eich** created JavaScript in 1995 at Netscape.'],
+[/who (created|invented|made) python\b/,'**Guido van Rossum** created Python.'],
+[/who (created|invented|made) linux/,'**Linus Torvalds** created the Linux kernel in 1991.'],
+[/who (created|invented|made) laravel/,'**Taylor Otwell** created Laravel.'],
+[/who (created|invented|made) git\b/,'**Linus Torvalds** created Git in 2005.'],
+[/who (founded|created|started) microsoft/,'**Bill Gates** and **Paul Allen** founded Microsoft in 1975.'],
+[/who (founded|created|started) apple/,'**Steve Jobs**, **Steve Wozniak** and **Ronald Wayne** founded Apple in 1976.'],
+[/who (founded|created|started) google/,'**Larry Page** and **Sergey Brin** founded Google in 1998.'],
+[/who (founded|created|started) facebook/,'**Mark Zuckerberg** founded Facebook in 2004 with college friends.'],
+[/who painted (the )?mona lisa/,'**Leonardo da Vinci** painted the Mona Lisa.'],
+[/who (built|made) (the )?taj mahal/,'The Mughal emperor **Shah Jahan** built the Taj Mahal in memory of his wife Mumtaz Mahal.'],
+[/where is (the )?taj mahal/,'The Taj Mahal is in **Agra, India**.'],
+[/where (is|are) (the )?(great )?pyramids?/,'The Great Pyramids are in **Giza, near Cairo, Egypt**.'],
+[/where is (the )?eiffel tower/,'The Eiffel Tower is in **Paris, France**.'],
+[/where is (the )?statue of liberty/,'The Statue of Liberty stands in **New York Harbor, USA**.'],
+[/national poet/,'**Kazi Nazrul Islam** is the national poet of Bangladesh.'],
+[/(national anthem|amar shonar bangla)/,'Bangladesh’s national anthem is **“Amar Shonar Bangla”**, written by **Rabindranath Tagore**.'],
+[/nobel.*(bangladesh|bengali)|first bengali.*nobel/,'**Rabindranath Tagore** won the Nobel Prize in Literature in 1913, and **Muhammad Yunus** won the Nobel Peace Prize in 2006 together with Grameen Bank.'],
+[/(official|national) language of bangladesh|language (of|in) bangladesh/,'The official language of Bangladesh is **Bangla (Bengali)**.'],
+[/national (flower|fruit|animal|bird|fish|sport|game|tree)/,function(l){
+  var k=l.match(/national (flower|fruit|animal|bird|fish|sport|game|tree)/)[1];
+  var M={flower:'the **Shapla (white water lily)**',fruit:'the **jackfruit (kathal)**',animal:'the **Royal Bengal tiger**',bird:'the **Doyel (oriental magpie-robin)**',fish:'the **Hilsa (ilish)**',sport:'**Kabaddi (Hadudu)**',game:'**Kabaddi (Hadudu)**',tree:'the **mango tree**'};
+  return 'Bangladesh’s national '+k+' is '+M[k]+'.';
+}],
+[/(independence|victory|language|martyrs?) day|mother language day|21 ?february|26 ?march|16 ?december/,function(l){
+  if(/victory|16 ?dec/.test(l))return 'Victory Day in Bangladesh is on **16 December** (1971).';
+  if(/independence|26 ?mar/.test(l))return 'Independence Day in Bangladesh is on **26 March** (1971).';
+  return 'Language Movement Day (Shaheed Dibosh), also International Mother Language Day, is on **21 February**.';
+}],
+[/cox.?s bazar/,'Cox’s Bazar in Bangladesh is famous for one of the world’s longest natural sea beaches, stretching roughly 120 km.'],
+[/sundarbans?/,'The **Sundarbans**, shared by Bangladesh and India, is the world’s largest mangrove forest and home to the Royal Bengal tiger.']
+];
+function quick(t){
+  var l=t.toLowerCase().replace(/[’]/g,"'").trim();
+  var r=mathAns(l);if(r)return r;
+  var cm=l.match(/capital(?: city)?(?: of| for| in)\s+(?:the\s+)?([a-z .'\-]+?)\s*[?!.]*$/)||l.match(/^(?:what(?:'s| is) )?(?:the )?([a-z .'\-]+?)(?:'s)? capital(?: city)?\s*[?!.]*$/);
+  if(cm){var k=normC(cm[1]);if(CAPS[k])return 'The capital of **'+titleCase(k)+'** is **'+CAPS[k]+'**.'}
+  var rv=l.match(/(?:which|what) country.*capital (?:city )?(?:is |called |named )?([a-z .'\-]+?)\s*[?!.]*$/)||l.match(/^([a-z .'\-]+?) is the capital (?:city )?of (?:which|what) country/);
+  if(rv){var cn=rv[1].trim().replace(/^the\s+/,'');for(var c in CAPS){if(CAPS[c].toLowerCase().split(/[ (,]/)[0]===cn.split(/[ (,]/)[0]&&CAPS[c].toLowerCase().indexOf(cn)===0)return '**'+CAPS[c].split(' (')[0]+'** is the capital of **'+titleCase(c)+'**.'}}
+  var cu=l.match(/currency (?:of|in|for|used in)\s+(?:the\s+)?([a-z .'\-]+?)\s*[?!.]*$/)||l.match(/^(?:what(?:'s| is) )?(?:the )?([a-z .'\-]+?) currency\s*[?!.]*$/);
+  if(cu){var kc=normC(cu[1]);if(CUR[kc])return 'The currency of **'+titleCase(kc)+'** is the **'+CUR[kc]+'**.'}
+  for(var i=0;i<GKT.length;i++){if(GKT[i][0].test(l))return typeof GKT[i][1]==='function'?GKT[i][1](l):GKT[i][1]}
+  return null;
+}
+function lookupSubject(t){
+  var l=t.toLowerCase().trim().replace(/[?!.]+$/,'');
+  if(l.length<3||!/[a-z]{3}/.test(l))return null;
+  if(/\b(portfolio|website|this site|project|price|cost|hire|service|phone|email)\b/.test(l))return null;
+  var PERS=/\b(debojit|he|his|him|you|your|yourself|u|ur|me|my|i|we|our)\b/;
+  var s=null,q=l.match(/^(?:who|what|where|when|which)\s+(?:is|was|are|were)\s+(?:an?\s+|the\s+)?(.+)$/);
+  if(q)s=q[1];
+  else{
+    q=l.match(/^(?:tell me about|define|meaning of|explain|information (?:on|about)|what do you know about|describe|history of)\s+(?:an?\s+|the\s+)?(.+)$/);
+    if(q)s=q[1];
+    else if(/^(who|when|where|which|what)\b/.test(l)&&l.split(/\s+/).length>=3)s=l;
+    else if(!/^(how|why|can|could|do|does|did|will|would|should|is|are|am)\b/.test(l)&&l.split(/\s+/).length<=4&&/^[a-z0-9 .'\-]{3,}$/.test(l))s=l;
+  }
+  if(!s||PERS.test(s))return null;
+  return s;
+}
+function shorten(ex){
+  var parts=ex.replace(/([.!?])\s+(?=[A-Z"“])/g,'$1\u0001').split('\u0001'),out='',n=0;
+  for(var i=0;i<parts.length&&n<2;i++){if((out+parts[i]).length>380&&out)break;out+=(out?' ':'')+parts[i];n++;if(out.length<60)n=Math.min(n,1)}
+  return out.length>420?out.slice(0,400).replace(/\s+\S*$/,'')+'…':out;
+}
+function wiki(q){
+  return new Promise(function(res){
+    var done=false,timer=setTimeout(function(){fin(null)},7000);
+    function fin(v){if(done)return;done=true;clearTimeout(timer);res(v)}
+    try{
+      fetch('https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch='+encodeURIComponent(q)+'&srlimit=1&format=json&origin=*')
+      .then(function(r){return r.json()})
+      .then(function(d){
+        var hit=d&&d.query&&d.query.search&&d.query.search[0];
+        if(!hit)return fin(null);
+        return fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+encodeURIComponent(hit.title.replace(/ /g,'_')))
+        .then(function(r){return r.json()})
+        .then(function(p){
+          if(!p||!p.extract)return fin(null);
+          var url=p.content_urls&&p.content_urls.desktop&&p.content_urls.desktop.page;
+          var act=url&&url.indexOf('https://en.wikipedia.org/')===0?[{label:'Read more on Wikipedia',href:url}]:null;
+          if(p.type==='disambiguation')return fin({s:'That could mean several different things. Could you be a bit more specific?',act:act,chips:['Tell me a fun fact','Show me his projects']});
+          fin({s:shorten(p.extract)+'\n\nSource: Wikipedia',act:act,chips:['Tell me a fun fact','What is the capital of Japan?','Show me his projects']});
+        });
+      }).catch(function(){fin(null)});
+    }catch(e){fin(null)}
+  });
+}
 
-/* ---------------- mini Python judge ---------------- */
-function PyErr(type, msg, line){ this.type = type; this.msg = msg; this.line = line; }
-var BUILTIN = {int:1, str:1, abs:1, max:1, min:1, input:1};
-var KW = {'if':1,'elif':1,'else':1,'for':1,'while':1,'def':1,'return':1,'import':1,'from':1,'in':1,'and':1,'or':1,'not':1,'class':1,'try':1,'except':1,'lambda':1};
-
-function stripComment(s){
-  var q = null;
-  for(var i = 0; i < s.length; i++){
-    var c = s[i];
-    if(q){ if(c === '\\') i++; else if(c === q) q = null; }
-    else if(c === '"' || c === "'") q = c;
-    else if(c === '#') return s.slice(0, i);
+function resolve(it,S,t){
+  var s=it.s;
+  if(typeof s==='function')return s(t);
+  if(Array.isArray(s)){
+    S.idx=S.idx||{};
+    var i=Math.floor(Math.random()*s.length);
+    if(s.length>1&&i===S.idx[it.id])i=(i+1)%s.length;
+    S.idx[it.id]=i;
+    return s[i];
   }
   return s;
 }
+var YES=/^\s*(yes|yeah|yep|yup|sure|ok(ay)?|please|go ahead|why not|share( it| his)?|sounds good)\b/i;
+var MORE=/^\s*(more|tell me more|go on|continue|what else|anything else|explain( more)?)\b/i;
 
-function splitArgs(s){
-  var d = 0, q = null, cur = '', out = [];
-  for(var i = 0; i < s.length; i++){
-    var c = s[i];
-    if(q){ cur += c; if(c === '\\'){ cur += s[++i] || ''; } else if(c === q) q = null; continue; }
-    if(c === '"' || c === "'"){ q = c; cur += c; continue; }
-    if(c === '(') d++;
-    if(c === ')') d--;
-    if(c === ',' && d === 0){ out.push(cur.trim()); cur = ''; continue; }
-    cur += c;
+var SHORTONLY={thanks:1,ack:1,compliment:1,sorry:1,love:1};
+function pick(t){
+  var best=null,bs=0,wc=t.trim().split(/\s+/).length;
+  I.forEach(function(it){
+    var m=t.toLowerCase().match(new RegExp(it.re.source,'g'));
+    var sc=m?Math.min(m.length,3)*it.w:0;
+    if(it.id==='greet'&&wc>4)sc=0;
+    /* "thanks / great / nice" only count in short messages, so "great, what projects has he built?" is answered as a question */
+    if(SHORTONLY[it.id]&&wc>4&&!(it.id==='thanks'&&/^\s*(thanks?|thank you|thx)\b/i.test(t)))sc=0;
+    /* "email address" / "website address" are not private questions */
+    if(it.id==='private'&&/address/i.test(t)&&/e-?mail|web ?site|\bweb\b|\bip\b|\burl\b|\bsite\b|link/i.test(t))sc=0;
+    if(sc>bs){bs=sc;best=it}
+  });
+  return best;
+}
+function unlistedName(t){var m=t.toLowerCase().match(/react|vue|angular|next\.?js|node\.?js|python|django|wordpress|flutter|android|swift|typescript|tailwind|bootstrap|docker|aws|ruby|golang/);return m?m[0]:null}
+
+function reply(S,text){
+  var t=String(text).trim(); S.turns++;
+  if(BAD.test(t)){
+    S.warns=(S.warns||0)+1;
+    var wm=S.warns===1?'Please keep our chat respectful. I’m happy to help, but I can’t continue if the language stays rude. This is a friendly warning.':S.warns===2?'That’s your second warning. Please use polite language. I’d love to keep helping you, but I won’t reply to rude or abusive messages.':'I won’t respond to abusive language. If you’d like to continue, please ask a respectful question and I’ll gladly help.';
+    S.lastOffer=false;
+    return [{s:wm,chips:['Show me his projects','Tell me a joke','Which technologies?']}];
   }
-  if(cur.trim() !== '' || out.length) out.push(cur.trim());
+  var qk=quick(t);
+  if(qk){S.lastOffer=false;S.last=null;return [{s:qk,chips:['Tell me a fun fact','What is the capital of Japan?','Show me his projects']}]}
+  if(/e-?mail|mail (id|address)/i.test(t)&&!/phone|mobile|whats ?app|\bcall\b|number/i.test(t)){
+    S.lastOffer=false;S.last=null;
+    var em=pageEmail();
+    return [{s:'You can email Debojit at **'+em+'**, or send a message through the contact form and he’ll get back to you.',act:[{label:'Email Debojit',href:'mailto:'+em},CT],chips:['How does a project work?','Show me his projects']}];
+  }
+  var wantsNow=CONTACT.test(t)||(S.offered&&YES.test(t));
+  S.lastOffer=false;
+  if(wantsNow){
+    if(S.turns>=KB.long||S.revealed){
+      S.revealed=true;
+      return [{s:'Of course! Here’s Debojit’s phone number. You can call, or message him on WhatsApp:'},{t:'phone',chips:['How does a project work?','Thanks!']}];
+    }
+    S.wants=true;
+    return [{s:'Happy to put you in touch with Debojit! Before I share his phone number, let’s make sure I’ve answered everything you need. Ask me about his skills, projects or process. You can also reach him right now through the contact form.',act:[CT],chips:['Which technologies?','Show me his projects','How long does it take?']}];
+  }
+  var m;
+  if(S.last&&Array.isArray(S.last.s)&&AGAIN.test(t)&&!pick(t)){
+    m={s:resolve(S.last,S,t),act:S.last.act,chips:S.last.next&&S.last.next.length?S.last.next:null,id:S.last.id};
+  }else if(MORE.test(t)&&S.last){
+    m={s:'Happy to go deeper. What would you like to know more about? I can cover skills, projects, process, timelines or pricing.',chips:(S.last.next&&S.last.next.length?S.last.next:DEF.slice(0,3))};
+  }else{
+    var it=t.length<2?null:pick(t);
+    var lk=(!it||it.w<=2)&&it&&it.id==='rec_gen'?null:((!it||it.w<=2)?lookupSubject(t):null);
+    if(lk){
+      S.last=null;
+      m={lookup:lk,id:'lookup',chips:['Tell me a fun fact','What is the capital of Japan?','Show me his projects'],fb:{s:'I’m not sure I have that information. I can help with Debojit’s work, general knowledge, chat and recommendations, or you can ask him directly through the contact form.',act:[CT],chips:DEF.slice(0,4)}};
+    }else if(it){
+      S.last=it;
+      var s=resolve(it,S,t);
+      m={s:s,act:it.act,chips:it.next&&it.next.length?it.next:null,id:it.id};
+    }else{
+      m={s:'I’m not sure I have that information. I can help with Debojit’s work, general knowledge, chat and recommendations, or you can ask him directly through the contact form.',act:[CT],chips:DEF.slice(0,4)};
+    }
+  }
+  var out=[m];
+  if(S.turns>=KB.long&&!S.revealed&&m.id!=='bye'&&!m.lookup){
+    if(S.wants){
+      S.revealed=true;
+      out.push({s:'You asked earlier about getting in touch, so here’s Debojit’s phone number:'},{t:'phone',chips:['How does a project work?','Thanks!']});
+    }else if(!S.offered){
+      S.offered=true;S.lastOffer=true;
+      m.s+='\n\nIf you’d like to talk with Debojit directly, just say so and I’ll share his phone number.';
+    }
+  }
   return out;
 }
+window.__aiBrain={reply:reply};
 
-function translate(expr, vars, line){
-  var re = /("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*')|([A-Za-z_]\w*)|(\d+\.\d*|\.\d+)|(\d+)|(\*\*|[-+*%(),])|(\s+)|(\/\/?)|(.)/g;
-  var m, js = '';
-  while((m = re.exec(expr))){
-    if(m[1]) js += m[1];
-    else if(m[2]){
-      var id = m[2];
-      if(id === 'True') js += 'true';
-      else if(id === 'False') js += 'false';
-      else if(id === 'None') js += 'null';
-      else if(Object.prototype.hasOwnProperty.call(vars, id)) js += '$v[' + JSON.stringify(id) + ']';
-      else if(BUILTIN[id]) js += '$f.' + id;
-      else if(KW[id]) throw new PyErr('NotSupported', "'" + id + "' is not supported by this demo judge yet. Try variables, + - * % and print().", line);
-      else throw new PyErr('NameError', "name '" + id + "' is not defined", line);
+var log=document.getElementById('aiLog');
+if(!log)return;
+var chipsEl=document.getElementById('aiChips'),form=document.getElementById('aiForm'),input=document.getElementById('aiIn'),resetBtn=document.getElementById('aiReset');
+var S,busy=false;
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br>')}
+function scroll(){log.scrollTop=log.scrollHeight}
+function row(cls,inner){var d=document.createElement('div');d.className='ai-m '+cls;d.innerHTML=inner;log.appendChild(d);scroll();return d}
+function addUser(t){row('u','<div class="ai-b">'+esc(t)+'</div>')}
+function addBot(m){
+  var body;
+  if(m.t==='phone'){
+    body='<div class="ai-ph"><small>DEBOJIT’S PHONE</small><b>'+KB.phoneShow+'</b><div class="ai-act"><a class="ai-a" href="tel:'+KB.phone+'">Call now</a><a class="ai-a o" href="https://wa.me/'+KB.phone.replace(/\D/g,'')+'" target="_blank" rel="noopener">WhatsApp</a></div></div>';
+  }else{
+    body=fmt(m.s);
+    if(m.act&&m.act.length)body+='<div class="ai-act">'+m.act.map(function(a){return '<a class="ai-a" href="'+a.href+'"'+(/^https?:/.test(a.href)?' target="_blank" rel="noopener noreferrer"':'')+'>'+esc(a.label)+'</a>'}).join('')+'</div>';
+  }
+  row('b','<div class="ai-av" aria-hidden="true">D</div><div class="ai-b">'+body+'</div>');
+}
+function typing(){return row('b','<div class="ai-av" aria-hidden="true">D</div><div class="ai-b ai-ty" aria-label="Assistant is typing"><i></i><i></i><i></i></div>')}
+function setChips(list){
+  chipsEl.innerHTML='';
+  (list||[]).forEach(function(c){var b=document.createElement('button');b.type='button';b.className='ai-chip';b.textContent=c;b.onclick=function(){send(c)};chipsEl.appendChild(b)});
+}
+function send(text){
+  text=String(text||'').trim();
+  if(!text||busy)return;
+  busy=true;addUser(text);input.value='';setChips([]);
+  var out=reply(S,text),i=0,chips=DEF;
+  out.forEach(function(m){if(m.chips)chips=m.chips});
+  function show(m){
+    addBot(m);i++;
+    if(i<out.length)next();else{busy=false;setChips(m.chips||chips)}
+  }
+  function next(){
+    var item=out[i],ty=typing();
+    if(item.lookup){
+      wiki(item.lookup).then(function(m){ty.remove();show(m||item.fb)});
+      return;
     }
-    else if(m[3]) throw new PyErr('NotSupported', 'decimal numbers are not supported by this demo judge', line);
-    else if(m[4] || m[5] || m[6]) js += m[0];
-    else if(m[7]) throw new PyErr('NotSupported', 'division is not supported by this demo judge', line);
-    else throw new PyErr('SyntaxError', 'invalid syntax', line);
+    var len=(item.s||'x').length;
+    setTimeout(function(){ty.remove();show(item)},450+Math.min(len*7,900));
   }
-  return js;
+  next();
 }
-
-function pyStr(v){
-  if(v === true) return 'True';
-  if(v === false) return 'False';
-  if(v === null || v === undefined) return 'None';
-  return String(v);
+function start(){
+  S={turns:0,warns:0,idx:{},wants:false,offered:false,lastOffer:false,revealed:false,last:null};
+  log.innerHTML='';busy=false;
+  addBot({s:'Hi! I’m Debojit’s assistant. Ask me about his work, general knowledge, or just chat. I can do math, tell jokes and recommend movies, books and more.'});
+  setChips(DEF);
 }
-
-function runPy(src, inp){
-  var inLines = inp === '' ? [] : inp.replace(/\r/g, '').split('\n'), qi = 0;
-  var out = [], vars = Object.create(null);
-  var $f = {
-    input:function(){ if(qi >= inLines.length) throw new PyErr('EOFError', 'EOF when reading a line'); return inLines[qi++]; },
-    int:function(x){
-      if(typeof x === 'string'){
-        var s = x.trim();
-        if(!/^[+-]?\d+$/.test(s)) throw new PyErr('ValueError', "invalid literal for int() with base 10: '" + x + "'");
-        return parseInt(s, 10);
-      }
-      if(typeof x === 'boolean') return x ? 1 : 0;
-      return Math.trunc(x);
-    },
-    str:function(x){ return pyStr(x); },
-    abs:function(x){ return Math.abs(x); },
-    max:function(){ return Math.max.apply(null, arguments); },
-    min:function(){ return Math.min.apply(null, arguments); }
-  };
-
-  function ev(expr, line){
-    var js = translate(expr, vars, line);
-    if(js.trim() === '') throw new PyErr('SyntaxError', 'invalid syntax', line);
-    try { return new Function('$v', '$f', 'return (' + js + ');')(vars, $f); }
-    catch(e){
-      if(e instanceof PyErr){ if(!e.line) e.line = line; throw e; }
-      if(e instanceof SyntaxError) throw new PyErr('SyntaxError', 'invalid syntax', line);
-      throw new PyErr('TypeError', 'unsupported operation', line);
-    }
-  }
-
-  var raw = src.replace(/\r/g, '').split('\n');
-  try {
-    for(var ln = 0; ln < raw.length; ln++){
-      var line = raw[ln], t = stripComment(line).trim(), no = ln + 1, m;
-      if(!t) continue;
-      if(/^\s/.test(line)) throw new PyErr('IndentationError', 'unexpected indent', no);
-      if((m = /^print\s*\((.*)\)\s*$/.exec(t))){
-        var args = splitArgs(m[1]).map(function(a){ return pyStr(ev(a, no)); });
-        out.push(args.join(' '));
-      } else if(/^print\s*\(/.test(t)){
-        throw new PyErr('SyntaxError', "'(' was never closed", no);
-      } else if((m = /^([A-Za-z_]\w*)\s*([-+*%])?=(?!=)\s*(.+)$/.exec(t))){
-        if(KW[m[1]]) throw new PyErr('SyntaxError', 'invalid syntax', no);
-        var val = ev(m[3], no);
-        if(m[2]){
-          if(!Object.prototype.hasOwnProperty.call(vars, m[1])) throw new PyErr('NameError', "name '" + m[1] + "' is not defined", no);
-          var o = vars[m[1]];
-          val = m[2] === '+' ? o + val : m[2] === '-' ? o - val : m[2] === '*' ? o * val : o % val;
-        }
-        vars[m[1]] = val;
-      } else {
-        ev(t, no);
-      }
-    }
-  } catch(e){
-    if(e instanceof PyErr) return {out:out.join('\n'), err:e};
-    throw e;
-  }
-  return {out:out.join('\n'), err:null};
+form.addEventListener('submit',function(e){e.preventDefault();send(input.value)});
+resetBtn.addEventListener('click',start);
+start();
+})();
+</script>
+<div class="ai-tip" id="aiTip" role="status"><button type="button" id="aiTipX" aria-label="Close">×</button><b>Hi, I’m Debojit’s AI</b>Ask me anything about his work.</div>
+<a class="ai-fab" id="aiFab" href="#assistant" aria-label="Ask Debojit’s AI assistant"><span class="ai-fab-lb">Ask my AI</span><span class="ai-fab-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 14l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z"/></svg><span class="ai-fab-dot"></span></span></a>
+<script>
+/* AI FLOATING BUTTON */
+(function(){
+var fab=document.getElementById('aiFab'),tip=document.getElementById('aiTip'),x=document.getElementById('aiTipX'),sec=document.getElementById('assistant');
+if(!fab||!sec)return;
+var KEY='aiTipSeen';
+function seen(){try{return sessionStorage.getItem(KEY)==='1'}catch(e){return false}}
+function mark(){try{sessionStorage.setItem(KEY,'1')}catch(e){}}
+function closeTip(){tip.classList.remove('on');mark()}
+x.addEventListener('click',closeTip);
+if(!seen()){
+  setTimeout(function(){if(!fab.classList.contains('hide'))tip.classList.add('on')},3500);
+  setTimeout(closeTip,13000);
 }
-
-function same(a, b){
-  var n = function(s){ return s.replace(/\s+$/g, '').split('\n').map(function(l){ return l.replace(/\s+$/g, ''); }).join('\n'); };
-  return n(a) === n(b);
-}
-
-/* ---------------- editor ---------------- */
-var ta = $('arTa'), hlEl = $('arHl'), gut = $('arGut');
-var TOK = /(#[^\n]*)|("(?:[^"\\\n]|\\.)*"?|'(?:[^'\\\n]|\\.)*'?)|\b(\d+)\b|\b(print|input|int|str|abs|max|min)\b|\b(if|elif|else|for|while|def|return|import|from|in|and|or|not|True|False|None)\b/g;
-
-function highlight(code){
-  var out = '', last = 0, m;
-  TOK.lastIndex = 0;
-  while((m = TOK.exec(code))){
-    out += esc(code.slice(last, m.index));
-    var c = m[1] ? 'cm' : m[2] ? 'st' : m[3] ? 'nu' : m[4] ? 'bi' : 'kw';
-    out += '<span class="t-' + c + '">' + esc(m[0]) + '</span>';
-    last = TOK.lastIndex;
-  }
-  return out + esc(code.slice(last)) + '\n';
-}
-
-function paintCode(){
-  var v = ta.value;
-  hlEl.innerHTML = highlight(v);
-  var n = v.split('\n').length, g = '';
-  for(var i = 1; i <= n; i++) g += '<div>' + i + '</div>';
-  gut.innerHTML = g;
-}
-
-ta.addEventListener('input', function(){ st.codes[st.i] = ta.value; paintCode(); });
-
-ta.addEventListener('keydown', function(e){
-  if(e.key === 'Tab' && !e.shiftKey && !e.ctrlKey && !e.metaKey && !e.altKey && !st.escTab){
-    e.preventDefault();
-    var s = ta.selectionStart, en = ta.selectionEnd;
-    ta.value = ta.value.slice(0, s) + '    ' + ta.value.slice(en);
-    ta.selectionStart = ta.selectionEnd = s + 4;
-    st.codes[st.i] = ta.value; paintCode();
-  } else if(e.key === 'Escape'){
-    st.escTab = true;
-  } else if((e.ctrlKey || e.metaKey) && e.key === 'Enter'){
-    e.preventDefault(); doRun();
-  } else if(e.key !== 'Shift'){
-    st.escTab = false;
-  }
+fab.addEventListener('click',function(e){
+  e.preventDefault();closeTip();
+  sec.scrollIntoView({behavior:'smooth',block:'start'});
+  setTimeout(function(){var i=document.getElementById('aiIn');if(i&&i.focus)try{i.focus({preventScroll:true})}catch(_){}},700);
 });
-
-/* ---------------- robot ---------------- */
-var bot = $('arBot'), say = $('arSay'), eyes = $('arEyes');
-function mood(m, text){
-  bot.setAttribute('class', 'ar-bot ' + m);
-  if(text){
-    say.textContent = text;
-    say.classList.remove('pop'); void say.offsetWidth; say.classList.add('pop');
-  }
+tip.addEventListener('click',function(e){if(e.target!==x){fab.click()}});
+if('IntersectionObserver' in window){
+  new IntersectionObserver(function(en){
+    var on=en[0].isIntersecting;
+    fab.classList.toggle('hide',on);
+    if(on)tip.classList.remove('on');
+  },{threshold:.3}).observe(sec);
 }
-var inView = false;
-if('IntersectionObserver' in window) new IntersectionObserver(function(en){ inView = en[0].isIntersecting; }).observe(root);
-document.addEventListener('pointermove', function(e){
-  if(!inView || bot.classList.contains('think')) return;
-  var r = bot.getBoundingClientRect();
-  var dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
-  var d = Math.max(1, Math.sqrt(dx * dx + dy * dy)), k = Math.min(1, d / 160);
-  eyes.style.transform = 'translate(' + (dx / d * 2.6 * k).toFixed(2) + 'px,' + (dy / d * 2.2 * k).toFixed(2) + 'px)';
+})();
+</script>
+
+<!-- PROJECT DETAILS DIALOG -->
+<dialog id="pjd" aria-label="Project details">
+<div class="pd">
+<button type="button" class="pd-x" id="pdx" aria-label="Close">×</button>
+<img class="pd-img" id="pdi" alt="">
+<div class="pd-b">
+<div class="tag mono" id="pdn"></div>
+<h3 id="pdt"></h3>
+<p id="pdd"></p>
+<div class="cs" id="pdcs"></div>
+<ul id="pdl"></ul>
+<div class="chips" id="pdc"></div>
+<div class="pd-act">
+<a class="btn" id="pdg" href="https://github.com/debojit-dev-bd" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+<a class="btn o" href="#contact" id="pdk">Want something similar?</a>
+</div>
+</div>
+</div>
+</dialog>
+
+<script>
+/* PROJECT DETAILS */
+(function(){
+var P=[
+{t:'Business Management System',sh:'Dashboard with roles, reports and invoicing.',d:'One dashboard where a business runs its daily operations, with the right access for every team member.',
+ r:'Full stack developer: database, backend and interface.',
+ p:'Sales, staff and invoices often live in separate places, which makes reports slow and easy to get wrong.',
+ sol:'A single Laravel dashboard where each team member sees only what their role allows, with reports and invoices built from the same data.',
+ o:'One place to run daily operations, ready-made summaries instead of manual reports, and printable invoices.',
+ f:['Role-based access for admins and staff','Reports and summaries at a glance','Invoice creation and printing','Searchable, filterable data tables'],s:['Laravel','MySQL','JavaScript'],g:''},
+{t:'E-commerce Platform',sh:'Storefront with cart, checkout and an admin panel.',d:'A storefront customers can browse and buy from, with an admin panel to manage the shop.',
+ r:'Full stack developer: storefront, checkout and admin panel.',
+ p:'Small shops need to sell online without juggling orders across chats and spreadsheets.',
+ sol:'A PHP storefront with categories, a cart and checkout, plus an admin panel to manage products and orders.',
+ o:'Customers can browse and order from any device, and the owner manages products and orders in one panel.',
+ f:['Product catalogue with categories','Shopping cart and checkout','Order management for admins','Responsive on phones and desktops'],s:['PHP','JavaScript','MySQL'],g:''},
+{t:'Company Website',sh:'Fast, responsive and SEO-ready business website.',d:'A fast, responsive business website that is easy to find on search engines.',
+ r:'Frontend developer: layout, styling and interactivity.',
+ p:'A business needs a professional site that loads quickly on any device and can be found on search engines.',
+ sol:'A mobile-first site in HTML, CSS and JavaScript with SEO-ready structure, optimised assets and clear calls to action.',
+ o:'A quick, clean site on every screen, with a contact form that turns visitors into enquiries.',
+ f:['Mobile-first, clean layout','SEO-ready structure and metadata','Quick loading, optimized assets','Contact form and clear calls to action'],s:['HTML','CSS','JavaScript'],g:''},
+{t:'Learning Portal',sh:'Courses, quizzes and progress tracking for students.',d:'An online place for students to take courses, practise with quizzes and see their progress.',
+ r:'Full stack developer: course system, quizzes and admin views.',
+ p:'Course material, quizzes and student progress are often scattered across different tools.',
+ sol:'A Laravel portal with lessons, quizzes with instant feedback and progress tracking, with separate student and admin views.',
+ o:'Students can see how far they have come, and admins manage courses without touching code.',
+ f:['Courses with lessons','Quizzes with instant feedback','Progress tracking per student','Separate student and admin views'],s:['Laravel','JavaScript','MySQL'],g:''},
+{t:'Inventory & POS',sh:'Stock, sales and printable receipts for small shops.',d:'A simple system for small shops to track stock, record sales and print receipts.',
+ r:'Full stack developer: stock tracking, sales screen and receipts.',
+ p:'Small shops lose track of stock and spend time adding up sales at the end of the day.',
+ sol:'A fast sales screen with live stock levels, low-stock alerts and printable receipts.',
+ o:'Accurate stock, quicker checkout and a daily sales summary without manual counting.',
+ f:['Live stock levels and low-stock alerts','Fast sales screen','Printable receipts','Daily sales summaries'],s:['PHP','MySQL','JavaScript'],g:''}
+];
+window.__projects=P; /* the AI assistant reads project facts from here */
+var dlg=document.getElementById('pjd');
+if(!dlg)return;
+var imgs=document.querySelectorAll('#wkStage .pj .pimg img');
+function esc(x){return String(x).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+window.openProject=function(i){
+  var p=P[i];if(!p)return;
+  var im=document.getElementById('pdi');
+  im.src=imgs[i]?imgs[i].src:'';im.alt=p.t+' banner';
+  document.getElementById('pdn').textContent='Project '+(i<9?'0':'')+(i+1);
+  document.getElementById('pdt').textContent=p.t;
+  document.getElementById('pdd').textContent=p.d;
+  document.getElementById('pdl').innerHTML=p.f.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
+  document.getElementById('pdc').innerHTML=p.s.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
+  var gb=document.getElementById('pdg');
+  gb.href=p.g||'https://github.com/debojit-dev-bd';
+  gb.innerHTML=p.g?'View on GitHub &rarr;':'More on GitHub &rarr;';
+  document.getElementById('pdcs').innerHTML=[['My role',p.r],['The problem it solves',p.p],['What I built',p.sol],['What it delivers',p.o]]
+    .filter(function(x){return x[1]}).map(function(x){return '<div><small>'+esc(x[0])+'</small><p>'+esc(x[1])+'</p></div>'}).join('');
+  dlg.showModal();
+};
+document.getElementById('pdx').onclick=function(){dlg.close()};
+document.getElementById('pdk').onclick=function(){dlg.close()};
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+})();
+
+/* SOCIAL LINKS
+   Paste your real LinkedIn address between the quotes. While it is empty, the LinkedIn buttons stay hidden
+   (no more links that open linkedin.com's home page). Social icons that have no address are hidden too. */
+(function(){
+var SOCIAL={linkedin:''};
+document.querySelectorAll('[data-social]').forEach(function(a){
+  var u=SOCIAL[a.getAttribute('data-social')];
+  if(u){a.href=u}else{a.style.display='none'}
 });
+document.querySelectorAll('.soc a[href="#"]').forEach(function(a){a.style.display='none'});
+})();
 
-/* ---------------- rendering ---------------- */
-function renderDesc(){
-  var p = PROBLEMS[st.i];
-  var h = '<div class="ar-ptitle">' + esc(p.title) + '</div>' +
-    '<div class="ar-sh" style="margin-top:0">Description</div><p class="ar-pp">' + esc(p.desc) + '</p>' +
-    '<div class="ar-sh">Input Format</div><div class="ar-box">' + esc(p.inFmt) + '</div>' +
-    '<div class="ar-sh">Output Format</div><div class="ar-box">' + esc(p.outFmt) + '</div>';
-  p.samples.forEach(function(s, k){
-    h += '<div class="ar-sh">Sample Case ' + (k + 1) + '</div><div class="ar-two">' +
-      '<div class="ar-box"><small>Input:</small><pre>' + esc(s[0]) + '</pre></div>' +
-      '<div class="ar-box"><small>Output:</small><pre>' + esc(s[1]) + '</pre></div></div>';
-  });
-  $('arDesc').innerHTML = h;
-  $('arDesc').scrollTop = 0;
-}
-
-function renderSubs(){
-  var list = st.subs[st.i], el = $('arSub');
-  if(!list.length){
-    el.innerHTML = '<div class="ar-empty">' + document.querySelector('[data-lt="sub"] svg').outerHTML +
-      'No submissions yet.<br>Write your solution and hit Submit.</div>';
-    return;
+/* CONTACT FORM */
+(function(){
+var f=document.getElementById('cf');if(!f)return;
+/* Optional: paste a Formspree (or similar) endpoint to send directly without opening an email app.
+   Example: 'https://formspree.io/f/xxxxxxx' */
+var ENDPOINT='';
+var TO='debojitkhastagir@gmail.com';
+var st=document.getElementById('cfst'),btn=document.getElementById('cfs');
+function say(t,c){st.textContent=t;st.className='nt'+(c?' '+c:'')}
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('cfn').value.trim(),
+      m=document.getElementById('cfe').value.trim(),
+      g=document.getElementById('cfm').value.trim(),
+      t=(f.querySelector('input[name="t"]:checked')||{}).value||'Other';
+  if(!n){say('Please enter your name.','er');return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){say('Please enter a valid email address.','er');return}
+  if(g.length<10){say('Please tell me a little more about your project.','er');return}
+  function viaMail(){
+    var body='Name: '+n+'\nEmail: '+m+'\nProject type: '+t+'\n\n'+g;
+    window.location.href='mailto:'+TO+'?subject='+encodeURIComponent('Project enquiry from '+n+' ('+t+')')+'&body='+encodeURIComponent(body);
+    say('Your email app should open now. Just press send.','ok');
   }
-  el.innerHTML = list.slice().reverse().map(function(s){
-    return '<div class="ar-sub ' + (s.ok ? 'ok' : 'bad') + '"><b>' + esc(s.verdict) + '</b>' +
-      '<span>' + s.pass + ' / ' + s.total + ' tests passed</span><small>' + esc(s.time) + '</small></div>';
-  }).join('');
-}
-
-function renderSample(){
-  var p = PROBLEMS[st.i], s = p.samples[st.sel] || p.samples[0];
-  var pills = p.samples.map(function(_, k){
-    return '<button type="button" class="ar-pill' + (k === st.sel ? ' on' : '') + '" data-k="' + k + '">Case ' + (k + 1) + '</button>';
-  }).join('');
-  $('arSample').innerHTML = '<div class="ar-pills">' + pills + '</div>' +
-    '<div class="ar-lbl">Input</div><div class="ar-io">' + esc(s[0]) + '</div>' +
-    '<div class="ar-lbl o">Expected Output</div><div class="ar-io o">' + esc(s[1]) + '</div>';
-}
-
-function renderTests(){
-  var p = PROBLEMS[st.i], ts = allTests(p), stat = st.tstat[st.i];
-  $('arTests').innerHTML = ts.map(function(t, k){
-    var sample = k < p.samples.length, s = stat[k];
-    return '<div class="ar-tr"><span class="ar-st' + (s === 'ok' ? ' ok' : s === 'bad' ? ' bad' : '') + '">' +
-      (s === 'ok' ? '&#10003;' : s === 'bad' ? '&#10005;' : (k + 1)) + '</span>' +
-      '<div><b>' + (sample ? 'Sample ' + (k + 1) : 'Hidden test ' + (k + 1)) + '</b>' +
-      '<small>' + (sample ? 'Input: ' + esc(oneLine(t[0])) : 'Input hidden until you submit') + '</small></div>' +
-      '<span class="ar-chip' + (s === 'ok' ? ' ok' : s === 'bad' ? ' bad' : '') + '">' +
-      (s === 'ok' ? 'Passed' : s === 'bad' ? 'Failed' : sample ? 'Sample' : 'Hidden') + '</span></div>';
-  }).join('');
-}
-
-function renderResults(){
-  var r = st.res[st.i], el = $('arResults');
-  if(!r){
-    el.innerHTML = '<div class="ar-empty">' + document.querySelector('[data-bt="results"] svg').outerHTML +
-      'Nothing judged yet.<br>Hit Run for the sample cases, or Submit to run every test.</div>';
-    return;
-  }
-  el.innerHTML = r;
-}
-
-function showLeft(k){
-  st.left = k;
-  [].forEach.call(root.querySelectorAll('[data-lt]'), function(b){ b.classList.toggle('on', b.dataset.lt === k); });
-  $('arDesc').hidden = k !== 'desc';
-  $('arSub').hidden = k !== 'sub';
-}
-
-function showTab(k){
-  st.tab = k;
-  [].forEach.call(root.querySelectorAll('[data-bt]'), function(b){ b.classList.toggle('on', b.dataset.bt === k); });
-  ['sample','tests','custom','results'].forEach(function(n){
-    $('ar' + n.charAt(0).toUpperCase() + n.slice(1)).hidden = n !== k;
-  });
-}
-
-function loadProblem(i){
-  timers.forEach(clearTimeout); timers = [];
-  st.i = i; st.sel = 0; st.busy = false;
-  var p = PROBLEMS[i];
-  $('arTitle').textContent = p.title;
-  $('arBadge').textContent = p.level;
-  $('arPrev').disabled = i === 0;
-  $('arNext').disabled = i === PROBLEMS.length - 1;
-  ta.value = st.codes[i];
-  paintCode(); renderDesc(); renderSubs(); renderSample(); renderTests(); renderResults();
-  setBusy(false);
-  showLeft('desc'); showTab('sample');
-  mood('idle', 'Ready when you are');
-}
-
-function setBusy(b){
-  st.busy = b;
-  $('arRun').disabled = b; $('arSbm').disabled = b;
-}
-
-/* ---------------- judging ---------------- */
-function judge(kind){
-  if(st.busy) return;
-  var p = PROBLEMS[st.i], code = st.codes[st.i];
-  var cases = kind === 'run' ? p.samples : allTests(p);
-  var results = cases.map(function(c, k){
-    var t0 = performance.now(), r;
-    try { r = runPy(code, c[0]); } catch(e){ r = {out:'', err:new PyErr('InternalError', 'the demo judge could not run this code', 0)}; }
-    var ms = performance.now() - t0;
-    var ok = !r.err && same(r.out, c[1]);
-    return {k:k, ok:ok, out:r.out, err:r.err, exp:c[1], inp:c[0], ms:ms, hidden: kind === 'submit' && k >= p.samples.length};
-  });
-
-  setBusy(true);
-  showTab('results');
-  mood('think', 'Judging…');
-  var el = $('arResults');
-  el.innerHTML = '<div class="ar-verdict" id="arVd"><span class="ar-spin"></span><div>Judging ' + cases.length + ' case' + (cases.length > 1 ? 's' : '') + '…<small>Running your code</small></div></div><div id="arRows"></div>';
-  el.scrollTop = 0;
-  var rows = $('arRows');
-  results.forEach(function(r){
-    var d = document.createElement('div');
-    d.className = 'ar-rw'; d.id = 'arR' + r.k;
-    d.style.animationDelay = (r.k * 60) + 'ms';
-    d.innerHTML = '<div class="ar-rh"><span class="ar-st"><i class="ar-spin"></i></span>' +
-      '<div class="ar-rb"><b>' + (kind === 'run' ? 'Sample ' + (r.k + 1) : r.hidden ? 'Hidden test ' + (r.k + 1) : r.k < p.samples.length ? 'Sample ' + (r.k + 1) : 'Test ' + (r.k + 1)) + '</b>' +
-      '<small>' + (r.hidden ? 'Input hidden' : 'Input: ' + esc(oneLine(r.inp))) + '</small></div><span class="ar-ms">…</span></div>';
-    rows.appendChild(d);
-  });
-
-  var step = 430, passed = 0;
-  results.forEach(function(r, n){
-    timers.push(setTimeout(function(){
-      if(r.ok) passed++;
-      var d = $('arR' + r.k);
-      var stEl = d.querySelector('.ar-st');
-      stEl.className = 'ar-st ' + (r.ok ? 'ok' : 'bad');
-      stEl.innerHTML = r.ok ? '&#10003;' : '&#10005;';
-      d.querySelector('.ar-ms').textContent = r.ms.toFixed(1) + ' ms';
-      if(!r.ok){
-        var got = r.err ? (r.err.line ? 'Line ' + r.err.line + ': ' : '') + r.err.type + ': ' + r.err.msg
-                        : (r.out === '' ? '(no output)' : r.out);
-        var diff = document.createElement('div');
-        diff.className = 'ar-diff';
-        diff.innerHTML = r.hidden && !r.err
-          ? '<div class="r" style="grid-column:1/-1"><small>Wrong answer on a hidden test</small>Your output did not match the expected answer.</div>'
-          : '<div class="g"><small>Expected</small>' + esc(r.exp) + '</div><div class="r"><small>' + (r.err ? 'Error' : 'Your output') + '</small>' + esc(got) + '</div>';
-        d.appendChild(diff);
-      }
-      if(kind === 'submit'){ st.tstat[st.i][r.k] = r.ok ? 'ok' : 'bad'; }
-      if(n === results.length - 1) finish();
-    }, 520 + n * step));
-  });
-
-  function finish(){
-    var total = results.length, allOk = passed === total;
-    var anyErr = results.some(function(r){ return r.err; });
-    var verdict = allOk ? 'Accepted' : anyErr ? 'Runtime Error' : 'Wrong Answer';
-    var vd = $('arVd');
-    vd.className = 'ar-verdict ' + (allOk ? 'ok' : 'bad');
-    var tt = results.reduce(function(a, r){ return a + r.ms; }, 0);
-    vd.innerHTML = '<div style="font-size:18px">' + (allOk ? '&#10003; ' : '&#10005; ') + (kind === 'run' && allOk ? 'Samples passed' : verdict) +
-      '<small>' + passed + ' / ' + total + ' ' + (kind === 'run' ? 'sample cases' : 'tests') + ' passed · ' + tt.toFixed(1) + ' ms' +
-      (kind === 'run' && allOk ? ' · now hit Submit to try the hidden tests' : '') + '</small></div>';
-    if(kind === 'submit'){
-      var d = new Date();
-      st.subs[st.i].push({verdict:verdict, ok:allOk, pass:passed, total:total,
-        time:('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2)});
-      renderSubs(); renderTests();
-    }
-    st.res[st.i] = $('arResults').innerHTML;
-    setBusy(false);
-    if(allOk) mood('happy', kind === 'submit' ? 'Accepted! Nice one.' : 'All samples pass!');
-    else mood('sad', anyErr ? 'Check the error above' : 'Not quite — compare the outputs');
-  }
-}
-
-function doRun(){
-  if(st.tab === 'custom'){ runCustom(); return; }
-  judge('run');
-}
-
-function runCustom(){
-  var out = $('arCout'), r;
-  try { r = runPy(st.codes[st.i], $('arCin').value); } catch(e){ r = {out:'', err:new PyErr('InternalError', 'the demo judge could not run this code', 0)}; }
-  if(r.err){
-    out.className = 'ar-io err';
-    out.textContent = (r.out ? r.out + '\n' : '') + (r.err.line ? 'Line ' + r.err.line + ': ' : '') + r.err.type + ': ' + r.err.msg;
-    mood('sad', 'Hmm, there is an error');
-  } else {
-    out.className = 'ar-io o';
-    out.textContent = r.out === '' ? '(no output)' : r.out;
-    mood('happy', 'Ran fine');
-  }
-}
-
-/* ---------------- events ---------------- */
-$('arRun').addEventListener('click', doRun);
-$('arSbm').addEventListener('click', function(){ judge('submit'); });
-$('arCrun').addEventListener('click', runCustom);
-
-root.addEventListener('click', function(e){
-  var t = e.target.closest('[data-lt],[data-bt],.ar-pill');
-  if(!t) return;
-  if(t.dataset.lt) showLeft(t.dataset.lt);
-  else if(t.dataset.bt) showTab(t.dataset.bt);
-  else { st.sel = +t.dataset.k; renderSample(); }
+  if(!ENDPOINT){viaMail();return}
+  btn.disabled=true;say('Sending…');
+  fetch(ENDPOINT,{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},body:JSON.stringify({name:n,email:m,type:t,message:g})})
+   .then(function(r){if(!r.ok)throw 0;say('Thanks! Your message was sent. I’ll reply soon.','ok');f.reset()})
+   .catch(function(){viaMail()})
+   .then(function(){btn.disabled=false});
 });
-
-$('arPrev').addEventListener('click', function(){ if(st.i > 0) loadProblem(st.i - 1); });
-$('arNext').addEventListener('click', function(){ if(st.i < PROBLEMS.length - 1) loadProblem(st.i + 1); });
-
-$('arReset').addEventListener('click', function(){
-  st.codes[st.i] = PROBLEMS[st.i].starter;
-  ta.value = st.codes[st.i]; paintCode();
-  mood('idle', 'Code reset');
-});
-
-$('arTheme').addEventListener('click', function(){ $('arCode').classList.toggle('dk'); });
-
-function setFs(on){
-  root.classList.toggle('fs', on);
-  document.documentElement.style.overflow = on ? 'hidden' : '';
-}
-$('arFs').addEventListener('click', function(){ setFs(!root.classList.contains('fs')); });
-document.addEventListener('keydown', function(e){
-  if(e.key === 'Escape' && root.classList.contains('fs') && document.activeElement !== ta) setFs(false);
-});
-
-loadProblem(0);
 })();
 </script>
 </body>
